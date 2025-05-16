@@ -1,6 +1,9 @@
-- Add the attached GetMoments.xcframework to your app target 'Frameworks and Libraries' section (setting to do not embed).
-- Add GetMoments.bundle to 'Cope Bundle Resources' phase of project (name must stay the same).
-- Add necessary dependencies (specified in podspec) to your Podfile.
-
-- Import GetMoments and create either GMApp (in SwiftUI) or GMViewController and present the view in your App (preferable as fullscreen cover).
-- That should be it -> build.
+- Add 'GetMoments' dependency into your podfile.
+- Configure privacy-sensitive usage description in apps Info.plist
+    - NSPhotoLibraryUsageDescription - access to users photo gallery
+    - NSCameraUsageDescription - access to camera for recording videos
+    - NSMicrophoneUsageDescription - access to microphone for recording videos with audio
+- Add 'Sign in with Apple' into app capabilities.
+- Add 'com.googleusercontent.apps.130734831164-48pa119m42s7c9mf2udf3gs7g29fsdfo' into URL Types in project configuration.
+- Import GetMoments and create either GMApp (in SwiftUI) or GMViewController and present the view in your App (preferable as fullscreen cover). 
+- That's it -> build and run the app.
