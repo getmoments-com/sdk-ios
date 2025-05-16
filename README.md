@@ -1,9 +1,10 @@
 - Add 'GetMoments' dependency into your podfile.
-- Configure privacy-sensitive usage description in apps Info.plist
+- Configure privacy-sensitive usage description in apps Info.plist:
     - NSPhotoLibraryUsageDescription - access to users photo gallery
     - NSCameraUsageDescription - access to camera for recording videos
     - NSMicrophoneUsageDescription - access to microphone for recording videos with audio
 - Add 'Sign in with Apple' into app capabilities.
-- Add 'com.googleusercontent.apps.130734831164-48pa119m42s7c9mf2udf3gs7g29fsdfo' into URL Types in project configuration.
+- Add URL Types in project configuration:
+    - com.googleusercontent.apps.130734831164-48pa119m42s7c9mf2udf3gs7g29fsdfo
 - Import GetMoments and create either GMApp (in SwiftUI) or GMViewController and present the view in your App (preferable as fullscreen cover). 
 - That's it -> build and run the app.
