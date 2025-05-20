@@ -6,5 +6,6 @@
 - Add 'Sign in with Apple' into app capabilities.
 - Add URL Types in project configuration:
     - com.googleusercontent.apps.130734831164-48pa119m42s7c9mf2udf3gs7g29fsdfo
-- Import GetMoments and create either GMApp (in SwiftUI) or GMViewController and present the view in your App (preferable as fullscreen cover). 
+- Import GetMoments and create either GMApp (SwiftUI) or GMViewController (UIKit) and present the view in your App (preferable as fullscreen cover).
+- Call method `GMSDK.initLibrary` to initialize the SDK after start (usually in `UIApplicationDelegate.didFinishLaunchingWithOptions`). 
 - That's it -> build and run the app.
