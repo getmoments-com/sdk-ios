@@ -3,6 +3,7 @@
     - NSPhotoLibraryUsageDescription - access to users photo gallery
     - NSCameraUsageDescription - access to camera for recording videos
     - NSMicrophoneUsageDescription - access to microphone for recording videos with audio
+- Add key 'CFBundleAllowMixedLocalizations' and set value to YES. This enables the static framework to retrieve localized strings from it's bundle.
 - Add 'Sign in with Apple' into app capabilities.
 - Add URL Types in project configuration:
     - com.googleusercontent.apps.130734831164-48pa119m42s7c9mf2udf3gs7g29fsdfo
