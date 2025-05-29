@@ -1,6 +1,6 @@
 Pod::Spec.new do |spec|
   spec.name                = "GetMoments"
-  spec.version             = "0.0.6"
+  spec.version             = "0.0.7"
   spec.license             = { :type => 'Custom', :file => 'LICENCE.md' }
   spec.homepage            = "https://getmoments.com"
   spec.author              = { "dv" => "david.vadura@evolwings.net" }
@@ -12,6 +12,7 @@ Pod::Spec.new do |spec|
   spec.libraries           = 'sqlite3'
   spec.resources           = ['GetMoments.bundle']
   spec.dependency 'FirebaseAuth', '~> 11.9.0'
+  spec.dependency 'FirebaseMessaging', '~> 11.9.0'
   spec.dependency 'GoogleSignIn', '~> 7.1.0'
   spec.dependency 'AWSCore', '~> 2.34.2'
   spec.dependency 'AWSS3', '~> 2.34.2'
