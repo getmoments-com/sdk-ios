@@ -1,3 +1,4 @@
+## Integration
 - Add 'GetMoments' dependency into your podfile.
 - Configure privacy-sensitive usage description in apps Info.plist:
     - NSPhotoLibraryUsageDescription - access to users photo gallery
@@ -10,3 +11,16 @@
 - Import GetMoments and create either GMApp (SwiftUI) or GMViewController (UIKit) and present the view in your App (preferable as fullscreen cover).
 - Call method `GMSDK.initLibrary` to initialize the SDK after start (usually in `UIApplicationDelegate.didFinishLaunchingWithOptions`). 
 - That's it -> build and run the app.
+
+## Customization (optional)
+The SDK supports customization to match the client apps appearance.
+To do this, pass any of the following data to the SDK init method (`GMSDK.initLibrary`).
+Parameters:
+- *colorPaletteJson: Data/NSData* with contents of color palette JSON
+- *headerLogo: UIImage* with client logo displayed on Profile screen
+- *background: UIImage* with background (visible on all screens in the SDK)
+
+Provided images can have both dark and light variant. The simplest way is using xcassets bundle,
+where each image can natively have a light/dark image variant. Then use 'UIImage(named:)' init method.
+
+**When not provided (e.g. you pass nil to the method parameters), default Get Moments style will be applied.**
