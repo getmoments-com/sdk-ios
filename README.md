@@ -15,12 +15,12 @@
 ## Customization (optional)
 The SDK supports customization to match the client apps appearance.
 To do this, pass any of the following data to the SDK init method (`GMSDK.initLibrary`).
-Parameters:
+Parameters are:
 - *colorPaletteJson: Data/NSData* with contents of color palette JSON
 - *headerLogo: UIImage* with client logo displayed on Profile screen
 - *background: UIImage* with background (visible on all screens in the SDK)
 
 Provided images can have both dark and light variant. The simplest way is using xcassets bundle,
-where each image can natively have a light/dark image variant. Then use 'UIImage(named:)' init method.
+where each image can natively have a light/dark image variant. Then use `UIImage(named:)` constructor.
 
-**When not provided (e.g. you pass nil to the method parameters), default Get Moments style will be applied.**
+**When these assets are not provided (e.g. you pass nil to the method parameters), default Get Moments style will be applied.**
