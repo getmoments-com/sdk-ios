@@ -16,7 +16,7 @@
   {"name": "buttonSecondaryBkgLight", "hex": "#F4F0FC", "opacity": 1},
   {"name": "buttonSecondaryBorderLight", "hex": "#C0A6FE", "opacity": 1},
   {"name": "buttonLinkLight", "hex": "#B293FF", "opacity": 1},
-  {"name": "buttonSocialBkgLight", "hex": "#D9C9FF33", "opacity": 1},
+  {"name": "buttonSocialBkgLight", "hex": "#D9C9FF", "opacity": 0.2},
   {"name": "buttonSocialBorderLight", "hex": "#B393FF", "opacity": 0.2},
   {"name": "headerBackgroundLight", "hex": "#FFFFFF", "opacity": 1},
   {"name": "selectedTabTintLight", "hex": "#8E68E6", "opacity": 1},
