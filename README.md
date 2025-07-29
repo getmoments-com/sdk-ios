@@ -23,4 +23,12 @@ Parameters are:
 Provided images can have both dark and light variant. The simplest way is using xcassets bundle,
 where each image can natively have a light/dark image variant. Then use `UIImage(named:)` constructor.
 
+To customize icons, you can create your own assets catalogue hosted in your app and add icons that will replaces Get Moments icons.
+Get Moments is using namespaces
+* icon
+* image
+* social
+
+This approach offers an alternative way of defining headerLogo and background as image/gm_logo and image/gm_default.
+
 **When these assets are not provided (e.g. you pass nil to the method parameters), default Get Moments style will be applied.**
