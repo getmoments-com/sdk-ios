@@ -6,7 +6,7 @@
 	<dict>
 		<key>Assets.car</key>
 		<data>
-		iUFZ1NC81gqehNq1yKG+xQHu+7M=
+		hK4bIRKelxOJynGXM+NANTGJvoM=
 		</data>
 		<key>Exo2Semibold.ttf</key>
 		<data>
@@ -32,7 +32,7 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			aaSY6Epdv14BA6W1exwyOiLacSA=
+			ZTVtEXuPD6YyqcEK5zLP/Oc6CVo=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -41,7 +41,7 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			DL/Lnt9cXeuAAYF8vKlS1ZUzcXo=
+			yE4Rs0WfBuMQGzyUoo3DBzJc6xA=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -50,7 +50,7 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			mV7J8/k5pIUImUPCkC/jQfztRZk=
+			sW3MKHVO0vIOTjprdf6BEccoi/8=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -63,7 +63,7 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			kwu60NGlWwglOTf7Ss5uMPbNjjY=
+			QjxTaBIl0WAGwtFwSC+BBI9aRn0=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -72,7 +72,7 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			GS9xXyPg9zg5uUgzuohJRpASrvs=
+			8IOaA1tPhrUwAqzFoVlBqpdV/Ek=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -82,21 +82,13 @@
 	<dict>
 		<key>Assets.car</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			iUFZ1NC81gqehNq1yKG+xQHu+7M=
-			</data>
 			<key>hash2</key>
 			<data>
-			492V2gYK84euTyYIoT9oOF1rm3BVb9FJj3K38Ee8LIQ=
+			qTYRBmzwoQgPWHQBs2DKbOFJdKhNP+G8F+QfnXFvbig=
 			</data>
 		</dict>
 		<key>Exo2Semibold.ttf</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			/OrAmCla4j8r0hnlZrHj8duCWnw=
-			</data>
 			<key>hash2</key>
 			<data>
 			fATGasp/JA6cw+FiFziMwXtq24Se2wRs7zL7RFy/M8I=
@@ -104,10 +96,6 @@
 		</dict>
 		<key>Inter-Bold.ttf</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			lGHnwIMTfCq+bRmPeE+w00GlJ6E=
-			</data>
 			<key>hash2</key>
 			<data>
 			KIMWCZseCkekcW0VkJgAXu98AGaSHzTjIAOT29sBlH8=
@@ -115,10 +103,6 @@
 		</dict>
 		<key>Inter-Medium.ttf</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			wdJdjBCttFqXDnHDh7vWOA8QmS0=
-			</data>
 			<key>hash2</key>
 			<data>
 			l62Ab1JuQVRtRjZbs6OTFF91t7FWiRPbdFSa2LjbqHI=
@@ -126,10 +110,6 @@
 		</dict>
 		<key>Inter-Regular.ttf</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			bjQw+QaktCtLY/2PM+SYpD2fjYQ=
-			</data>
 			<key>hash2</key>
 			<data>
 			QNaS/OGI5EceKzy6k3vpZ4ePYxrT67vc1YdofH6+DII=
@@ -137,10 +117,6 @@
 		</dict>
 		<key>Inter-SemiBold.ttf</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			tL2va91qR5tGxFKnu64T9csgeb8=
-			</data>
 			<key>hash2</key>
 			<data>
 			eKhD+t6dRhKlVnMC+1lbVpdutfzr9P6lpZEtY4uvzeM=
@@ -148,49 +124,33 @@
 		</dict>
 		<key>cs.lproj/Localizable.strings</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			aaSY6Epdv14BA6W1exwyOiLacSA=
-			</data>
 			<key>hash2</key>
 			<data>
-			VsH8HeRRKjuZlEQluqf7vqJ5R3dyKjc/4feBko2YbPI=
+			di3nqTw5x/FAzv5ZS8Qmtzz3OTaDkWuOcmXg9DaW258=
 			</data>
 			<key>optional</key>
 			<true/>
 		</dict>
 		<key>en.lproj/Localizable.strings</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			DL/Lnt9cXeuAAYF8vKlS1ZUzcXo=
-			</data>
 			<key>hash2</key>
 			<data>
-			IlMlkdMoABu1bAgiH/78Goy08TvcfViJDyF/+oWTrOY=
+			E8RKMt/6oQD+0MTLeuSYtSLfb06Fj1FtBT0aRm5zejU=
 			</data>
 			<key>optional</key>
 			<true/>
 		</dict>
 		<key>fi.lproj/Localizable.strings</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			mV7J8/k5pIUImUPCkC/jQfztRZk=
-			</data>
 			<key>hash2</key>
 			<data>
-			cM4j7MusnVh9OE97o3q08SzOlA4hnxyFLFw3kx0CtS0=
+			eG5s4yFFYKlWRcR32n8tzbfH2xzlVf1t6cE+1ETwAV8=
 			</data>
 			<key>optional</key>
 			<true/>
 		</dict>
 		<key>gm-palette.json</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			mU73W2Eztq2RLCa5L08ONnz+FaI=
-			</data>
 			<key>hash2</key>
 			<data>
 			qTFIXsAlDaxrTdRIdl3stfvypLWGj0xtSlBo9jBs1jY=
@@ -198,26 +158,18 @@
 		</dict>
 		<key>hu.lproj/Localizable.strings</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			kwu60NGlWwglOTf7Ss5uMPbNjjY=
-			</data>
 			<key>hash2</key>
 			<data>
-			xwMyOoHqsunjYtm5cIarPoakFC9BU4ycoyhiJr4hCpw=
+			OUIgIA6kO/Yp30eUk5iVhrdLl6lBTtfYh1V+hakLbeE=
 			</data>
 			<key>optional</key>
 			<true/>
 		</dict>
 		<key>sk.lproj/Localizable.strings</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			GS9xXyPg9zg5uUgzuohJRpASrvs=
-			</data>
 			<key>hash2</key>
 			<data>
-			/pbkLlsnKvcIYWrJnMd/wjyMuENFWTaKTn/YXIh5z+c=
+			mcw4LhuvM0gUT3qmTtE5zAg2H7kE7dgoCP0IhfBaSNU=
 			</data>
 			<key>optional</key>
 			<true/>
