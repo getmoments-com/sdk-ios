@@ -6,7 +6,7 @@
 	<dict>
 		<key>Assets.car</key>
 		<data>
-		hK4bIRKelxOJynGXM+NANTGJvoM=
+		D5ozy9ln7cMGRl3uq6U7idTEZ9M=
 		</data>
 		<key>Exo2Semibold.ttf</key>
 		<data>
@@ -32,7 +32,7 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			ZTVtEXuPD6YyqcEK5zLP/Oc6CVo=
+			rDfyh4hhAYFKenRbt7GfWjWozCQ=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -41,7 +41,7 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			yE4Rs0WfBuMQGzyUoo3DBzJc6xA=
+			AcxKo1bnPTIimmqOBD/OmC+YoLo=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -57,7 +57,7 @@
 		</dict>
 		<key>gm-palette.json</key>
 		<data>
-		mU73W2Eztq2RLCa5L08ONnz+FaI=
+		VCzmL+Hd4VcWY4BMqlOlkmbZkdc=
 		</data>
 		<key>hu.lproj/Localizable.strings</key>
 		<dict>
@@ -82,13 +82,21 @@
 	<dict>
 		<key>Assets.car</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			D5ozy9ln7cMGRl3uq6U7idTEZ9M=
+			</data>
 			<key>hash2</key>
 			<data>
-			qTYRBmzwoQgPWHQBs2DKbOFJdKhNP+G8F+QfnXFvbig=
+			RrRz7C64y08nOS1T5XThAnYk175e7Vf6j/h96RyFXgA=
 			</data>
 		</dict>
 		<key>Exo2Semibold.ttf</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			/OrAmCla4j8r0hnlZrHj8duCWnw=
+			</data>
 			<key>hash2</key>
 			<data>
 			fATGasp/JA6cw+FiFziMwXtq24Se2wRs7zL7RFy/M8I=
@@ -96,6 +104,10 @@
 		</dict>
 		<key>Inter-Bold.ttf</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			lGHnwIMTfCq+bRmPeE+w00GlJ6E=
+			</data>
 			<key>hash2</key>
 			<data>
 			KIMWCZseCkekcW0VkJgAXu98AGaSHzTjIAOT29sBlH8=
@@ -103,6 +115,10 @@
 		</dict>
 		<key>Inter-Medium.ttf</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			wdJdjBCttFqXDnHDh7vWOA8QmS0=
+			</data>
 			<key>hash2</key>
 			<data>
 			l62Ab1JuQVRtRjZbs6OTFF91t7FWiRPbdFSa2LjbqHI=
@@ -110,6 +126,10 @@
 		</dict>
 		<key>Inter-Regular.ttf</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			bjQw+QaktCtLY/2PM+SYpD2fjYQ=
+			</data>
 			<key>hash2</key>
 			<data>
 			QNaS/OGI5EceKzy6k3vpZ4ePYxrT67vc1YdofH6+DII=
@@ -117,6 +137,10 @@
 		</dict>
 		<key>Inter-SemiBold.ttf</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			tL2va91qR5tGxFKnu64T9csgeb8=
+			</data>
 			<key>hash2</key>
 			<data>
 			eKhD+t6dRhKlVnMC+1lbVpdutfzr9P6lpZEtY4uvzeM=
@@ -124,24 +148,36 @@
 		</dict>
 		<key>cs.lproj/Localizable.strings</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			rDfyh4hhAYFKenRbt7GfWjWozCQ=
+			</data>
 			<key>hash2</key>
 			<data>
-			di3nqTw5x/FAzv5ZS8Qmtzz3OTaDkWuOcmXg9DaW258=
+			mAS94UTVPCfAF0aLCRrHH5aER43mnea8fLx+bdEKs6Q=
 			</data>
 			<key>optional</key>
 			<true/>
 		</dict>
 		<key>en.lproj/Localizable.strings</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			AcxKo1bnPTIimmqOBD/OmC+YoLo=
+			</data>
 			<key>hash2</key>
 			<data>
-			E8RKMt/6oQD+0MTLeuSYtSLfb06Fj1FtBT0aRm5zejU=
+			xypPIgCeWMpbg489RTpRfCZYzh+jypien7dtWXO2t2k=
 			</data>
 			<key>optional</key>
 			<true/>
 		</dict>
 		<key>fi.lproj/Localizable.strings</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			sW3MKHVO0vIOTjprdf6BEccoi/8=
+			</data>
 			<key>hash2</key>
 			<data>
 			eG5s4yFFYKlWRcR32n8tzbfH2xzlVf1t6cE+1ETwAV8=
@@ -151,13 +187,21 @@
 		</dict>
 		<key>gm-palette.json</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			VCzmL+Hd4VcWY4BMqlOlkmbZkdc=
+			</data>
 			<key>hash2</key>
 			<data>
-			qTFIXsAlDaxrTdRIdl3stfvypLWGj0xtSlBo9jBs1jY=
+			0iBqDndbNeA0Rfd4SPTI6nbjCG5KZXEG/XAiSgujUoY=
 			</data>
 		</dict>
 		<key>hu.lproj/Localizable.strings</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			QjxTaBIl0WAGwtFwSC+BBI9aRn0=
+			</data>
 			<key>hash2</key>
 			<data>
 			OUIgIA6kO/Yp30eUk5iVhrdLl6lBTtfYh1V+hakLbeE=
@@ -167,6 +211,10 @@
 		</dict>
 		<key>sk.lproj/Localizable.strings</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			8IOaA1tPhrUwAqzFoVlBqpdV/Ek=
+			</data>
 			<key>hash2</key>
 			<data>
 			mcw4LhuvM0gUT3qmTtE5zAg2H7kE7dgoCP0IhfBaSNU=

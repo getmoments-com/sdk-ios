@@ -47,6 +47,7 @@
 
   {"name": "primaryDesat200", "hex": "#CCCCD3", "opacity": 1},
   {"name": "primaryDesat400", "hex": "#A6A2AE", "opacity": 1},
+  {"name": "primaryDesat500", "hex": "#928D9A", "opacity": 1},
   {"name": "primaryDesat600", "hex": "#78727D", "opacity": 1},
   {"name": "primaryDesat700", "hex": "#6E636F", "opacity": 1},
   {"name": "primaryDesat800", "hex": "#2D213B", "opacity": 1},
@@ -83,17 +84,24 @@
   {"name": "alertDarkComp", "hex": "#510D00", "opacity": 1},
   {"name": "alertLight", "hex": "#F75A26", "opacity": 1},
   {"name": "alertLightComp", "hex": "#FFC9B8", "opacity": 1},
+  
+  {"name": "errorAlertDark", "hex": "#F87045", "opacity": 1},
+  {"name": "errorAlertLight", "hex": "#F75826", "opacity": 1},
 
+  {"name": "infoToastFill", "hex": "#CECECF", "opacity": 1},
+  {"name": "infoToastFillDark", "hex": "#333333", "opacity": 1},
   {"name": "toastFill", "hex": "#ECF4DE", "opacity": 1},
   {"name": "toastFillDark", "hex": "#1F2E03", "opacity": 1},
 
+  {"name": "cardFillDark", "hex": "#818692", "opacity": 0.1},
+  {"name": "cardFillLight", "hex": "#aaabb1", "opacity": 0.1},
   {"name": "cardLowDark", "hex": "#689426", "opacity": 0.2},
   {"name": "cardMediumDark", "hex": "#689426", "opacity": 0.6},
   {"name": "cardLowLight", "hex": "#B0E04F", "opacity": 0.2},
   {"name": "cardMediumLight", "hex": "#B0E04F", "opacity": 0.6},
 
-  {"name": "eventFillDark", "hex": "#828792", "opacity": 0.1},
-  {"name": "eventFillLight", "hex": "#ABABB0", "opacity": 0.1},
+  {"name": "eventFillDark", "hex": "#818692", "opacity": 0.1},
+  {"name": "eventFillLight", "hex": "#AAABB1", "opacity": 0.1},
 
   {"name": "editorGreen", "hex": "#8EB441", "opacity": 1},
   {"name": "editorRed", "hex": "#F33F4E", "opacity": 1},
