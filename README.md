@@ -1,5 +1,21 @@
-## Integration
-- Add 'GetMoments' dependency into your podfile.
+# Get Moments SDK (GMSDK) Integration Guide
+
+## Requirements
+- iOS 15.0 or later
+- Xcode 26.3 or later
+
+## Installation
+
+### CocoaPods
+Add 'GetMoments' dependency into your Podfile:
+```ruby
+pod 'GetMoments'
+```
+
+## Integration steps
+
+### Step-by-step
+- Add 'GetMoments' dependency with preferred distribution method.
 - Configure privacy-sensitive usage description in apps Info.plist:
     - NSPhotoLibraryUsageDescription - access to users photo gallery
     - NSCameraUsageDescription - access to camera for recording videos
@@ -12,9 +28,152 @@
 - Call method `GMSDK.initLibrary` to initialize the SDK after start (usually in `UIApplicationDelegate.didFinishLaunchingWithOptions`). 
 - That's it -> build and run the app.
 
+### Info.plist properties
+As specified in the step-by-step guide above, these fields need to be in your projects Info.plist file for GMSDK to work properly.
+
+```xml
+<key>NSPhotoLibraryUsageDescription</key>
+<string>We need access to your photo library to select and upload photos</string>
+
+<key>NSCameraUsageDescription</key>
+<string>We need access to your camera to record videos</string>
+
+<key>NSMicrophoneUsageDescription</key>
+<string>We need access to your microphone to record videos with audio</string>
+
+<key>CFBundleAllowMixedLocalizations</key>
+<true/>
+```
+
+### URL Scheme
+**This configuration is required only if your app isn't using SSO (specified below).** Add the following URL Type in your project configuration (Target > Info > URL Types):
+- **Identifier:** Google OAuth
+- **URL Schemes:** `com.googleusercontent.apps.130734831164-48pa119m42s7c9mf2udf3gs7g29fsdfo`
+
+### Handle deep links
+Enable deep linking into specific SDK screens:
+
+```swift
+// In your App Delegate or Scene Delegate
+func application(
+    _ app: UIApplication,
+    open url: URL,
+    options: [UIApplication.OpenURLOptionsKey : Any] = [:]
+) -> Bool {
+    GMSDK.handleDeeplink(url: url)
+    return true
+}
+```
+
+For SwiftUI, deep links are automatically handled by `GMView` via `.onOpenURL` and `.onContinueUserActivity`.
+
+### Register orientation changes
+Support orientation changes in the SDK:
+
+```swift
+func application(
+    _ application: UIApplication,
+    supportedInterfaceOrientationsFor window: UIWindow?
+) -> UIInterfaceOrientationMask {
+    return GMSDK.registerOrientationChanges()
+}
+```
+
+### SSO
+To skip login inside GMSDK, you can supply a user configuration object to SDK initLibrary method that will be used to automatically authenticate the user (skipping login/registration screens).
+
+Use `UserConfiguration` for external authentication and user identification:
+```swift
+let userConfig = UserConfiguration(
+    userId: "user123",
+    token: "auth-token-xyz",
+    firstName: "John",
+    lastName: "Doe",
+    email: "john.doe@example.com"
+)
+```
+
+**Properties:**
+- `userId: String` (required) - Unique string identifying the user
+- `token: String?` - Token for optional verification with your backend
+- `firstName: String?` - User's first name
+- `lastName: String?` - User's last name
+- `email: String?` - User's contact email
+
+### SwiftUI example
+
+Import the SDK and add the GMView to your app:
+
+```swift
+import SwiftUI
+import GetMoments
+
+@main
+struct MyApp: App {
+    init() {
+        // Initialize the SDK
+        GMSDK.initLibrary(appId: "your-app-id")
+    }
+    
+    var body: some Scene {
+        WindowGroup {
+            ContentView()
+        }
+    }
+}
+
+struct ContentView: View {
+    @State private var showGetMoments = false
+    
+    var body: some View {
+        Button("Open Get Moments") {
+            showGetMoments = true
+        }
+        .fullScreenCover(isPresented: $showGetMoments) {
+            GMView()
+        }
+    }
+}
+```
+
+### UIKit example
+
+Import the SDK and present the GMViewController:
+
+```swift
+import UIKit
+import GetMoments
+
+class AppDelegate: UIResponder, UIApplicationDelegate {
+    func application(
+        _ application: UIApplication,
+        didFinishLaunchingWithOptions launchOptions: [UIApplication.LaunchOptionsKey: Any]?
+    ) -> Bool {
+        // Initialize the SDK
+        GMSDK.initLibrary(appId: "your-app-id")
+        return true
+    }
+}
+
+class ViewController: UIViewController {
+    @IBAction func openGetMoments(_ sender: Any) {
+        let getMomentsVC = GMViewController()
+        getMomentsVC.modalPresentationStyle = .fullScreen
+        present(getMomentsVC, animated: true)
+    }
+}
+```
+
 ## Customization (optional)
-The SDK supports customization to match the client apps appearance.
-To do this, pass any of the following data to the SDK init method (`GMSDK.initLibrary`).
+The SDK supports customization to match the client apps appearance. Use `UIConfiguration` to customize the SDK's appearance:
+
+```swift
+let uiConfig = UIConfiguration(
+    colorPaletteJson: colorData,
+    headerLogo: UIImage(named: "AppLogo"),
+    background: UIImage(named: "AppBackground")
+)
+```
 Parameters are:
 - *colorPaletteJson: Data/NSData* with contents of color palette JSON
 - *headerLogo: UIImage* with client logo displayed on Profile screen
