@@ -5,7 +5,7 @@ Pod::Spec.new do |spec|
   spec.homepage            = "https://getmoments.com"
   spec.author              = { "dv" => "david.vadura@evolwings.net" }
   spec.summary             = "SDK containing functionality of Get Moments, enabling developers to easily embed Get Moments into their app."
-  spec.source              = { :git => "https://git.ximilar.com/getmoments/mobile/ios-sdk.git", :tag => "#{spec.version}" }
+  spec.source              = { :http => "https://git.ximilar.com/getmoments/mobile/getmoments-sdk-ios/-/releases/3.5.5/downloads/GetMoments-3.5.5.zip", :sha256 => "80ced2f7b480bfc210e96d84f8f6b275f396deeb00ba04bceabad2d76ecb981f" }
   spec.platform            = :ios, '15.6'
   spec.readme              = 'README.md'
   spec.vendored_frameworks = ['GetMoments.xcframework', 'Nuke.xcframework']
