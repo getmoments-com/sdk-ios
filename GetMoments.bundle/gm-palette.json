@@ -88,6 +88,9 @@
   {"name": "errorAlertDark", "hex": "#F87045", "opacity": 1},
   {"name": "errorAlertLight", "hex": "#F75826", "opacity": 1},
 
+  {"name": "errorAlertDestructiveDark", "hex": "#F33F4E", "opacity": 1},
+  {"name": "errorAlertDestructiveLight", "hex": "#E40A1C", "opacity": 1},
+
   {"name": "infoToastFill", "hex": "#CECECF", "opacity": 1},
   {"name": "infoToastFillDark", "hex": "#333333", "opacity": 1},
   {"name": "toastFill", "hex": "#ECF4DE", "opacity": 1},
