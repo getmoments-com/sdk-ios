@@ -6,6 +6,11 @@
 
 ## Installation
 
+### Swift Package Manager
+Add this repository url to your project SPM dependencies. All other dependencies will be downloaded automatically.
+
+After the repository is fetched, add `GetMoments.bundle` to your *Copy Bundle Resources* phase.
+
 ### CocoaPods
 Add 'GetMoments' dependency into your Podfile:
 ```ruby
