@@ -1,6 +1,6 @@
 Pod::Spec.new do |spec|
   spec.name                = "GetMoments"
-  spec.version             = "3.5.8"
+  spec.version             = "3.6.2"
   spec.license             = { :type => 'Custom', :file => 'LICENCE.md' }
   spec.homepage            = "https://getmoments.com"
   spec.author              = { "dv" => "david.vadura@evolwings.net" }
