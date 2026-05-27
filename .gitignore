@@ -1,2 +1,8 @@
+# Build artifacts — distributed via GitLab release attachments, not git.
+GetMoments.xcframework/
+Nuke.xcframework/
+*.xcframework.zip
+GetMoments-*.zip
 
+# macOS
 .DS_Store
