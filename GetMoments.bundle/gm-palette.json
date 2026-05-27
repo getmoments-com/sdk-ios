@@ -42,9 +42,11 @@
   {"name": "primary400", "hex": "#B293FF", "opacity": 1},
   {"name": "primary500", "hex": "#A579E6", "opacity": 1},
   {"name": "primary600", "hex": "#8E68E6", "opacity": 1},
+  {"name": "primary700", "hex": "#7B4EE4", "opacity": 1},
   {"name": "primary800", "hex": "#594293", "opacity": 1},
   {"name": "primary900", "hex": "#443561", "opacity": 1},
 
+  {"name": "primaryDesat50", "hex": "#F2EFF4", "opacity": 1},
   {"name": "primaryDesat200", "hex": "#CCCCD3", "opacity": 1},
   {"name": "primaryDesat400", "hex": "#A6A2AE", "opacity": 1},
   {"name": "primaryDesat500", "hex": "#928D9A", "opacity": 1},
