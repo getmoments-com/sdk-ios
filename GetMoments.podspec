@@ -15,4 +15,5 @@ Pod::Spec.new do |spec|
   spec.dependency 'AWSCore', '~> 2.34.2'
   spec.dependency 'AWSS3', '~> 2.34.2'
   spec.dependency 'SmoothGradient', '~> 1.0.0'
+  spec.dependency 'lottie-ios', '~> 4.5.0'
 end
