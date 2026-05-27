@@ -17,6 +17,7 @@ let package = Package(
         .package(url: "https://github.com/google/GoogleSignIn-iOS", from: "7.1.0"),
         .package(url: "https://github.com/aws-amplify/aws-sdk-ios-spm", from: "2.34.2"),
         .package(url: "https://github.com/raymondjavaxx/SmoothGradient", from: "1.0.0"),
+        .package(url: "https://github.com/airbnb/lottie-ios", from: "4.5.0"),
     ],
     targets: [
         .target(
