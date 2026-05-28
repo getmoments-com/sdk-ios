@@ -1,0 +1,1108 @@
+{
+  "object" : {
+    "artifacts" : [
+      {
+        "kind" : {
+          "xcframework" : {
+
+          }
+        },
+        "packageRef" : {
+          "identity" : "aws-sdk-ios-spm",
+          "kind" : "remoteSourceControl",
+          "location" : "https://github.com/aws-amplify/aws-sdk-ios-spm",
+          "name" : "AWSiOSSDKV2"
+        },
+        "path" : "/Users/dominikagajdova/Desktop/desktop/Projects/getmoments-sdk-ios/.build/index-build/artifacts/aws-sdk-ios-spm/AWSSQS/AWSSQS.xcframework",
+        "source" : {
+          "checksum" : "6141c8ca77bbeffab283c120694f28647b68743216c0725a90cbe90fda144b7f",
+          "type" : "remote",
+          "url" : "https://releases.amplify.aws/aws-sdk-ios/AWSSQS-2.41.0.zip"
+        },
+        "targetName" : "AWSSQS"
+      },
+      {
+        "kind" : {
+          "xcframework" : {
+
+          }
+        },
+        "packageRef" : {
+          "identity" : "aws-sdk-ios-spm",
+          "kind" : "remoteSourceControl",
+          "location" : "https://github.com/aws-amplify/aws-sdk-ios-spm",
+          "name" : "AWSiOSSDKV2"
+        },
+        "path" : "/Users/dominikagajdova/Desktop/desktop/Projects/getmoments-sdk-ios/.build/index-build/artifacts/aws-sdk-ios-spm/AWSKinesisVideoSignaling/AWSKinesisVideoSignaling.xcframework",
+        "source" : {
+          "checksum" : "dd4f4b80e9cfa08c47f744df4bf5d69256eb63bf0db1e4aedd9d4ffaa53234bd",
+          "type" : "remote",
+          "url" : "https://releases.amplify.aws/aws-sdk-ios/AWSKinesisVideoSignaling-2.41.0.zip"
+        },
+        "targetName" : "AWSKinesisVideoSignaling"
+      },
+      {
+        "kind" : {
+          "xcframework" : {
+
+          }
+        },
+        "packageRef" : {
+          "identity" : "aws-sdk-ios-spm",
+          "kind" : "remoteSourceControl",
+          "location" : "https://github.com/aws-amplify/aws-sdk-ios-spm",
+          "name" : "AWSiOSSDKV2"
+        },
+        "path" : "/Users/dominikagajdova/Desktop/desktop/Projects/getmoments-sdk-ios/.build/index-build/artifacts/aws-sdk-ios-spm/AWSMachineLearning/AWSMachineLearning.xcframework",
+        "source" : {
+          "checksum" : "967988a338dda0364bffd0283f6410bb1fa3719981ea0aa7413f0b16733331b1",
+          "type" : "remote",
+          "url" : "https://releases.amplify.aws/aws-sdk-ios/AWSMachineLearning-2.41.0.zip"
+        },
+        "targetName" : "AWSMachineLearning"
+      },
+      {
+        "kind" : {
+          "xcframework" : {
+
+          }
+        },
+        "packageRef" : {
+          "identity" : "aws-sdk-ios-spm",
+          "kind" : "remoteSourceControl",
+          "location" : "https://github.com/aws-amplify/aws-sdk-ios-spm",
+          "name" : "AWSiOSSDKV2"
+        },
+        "path" : "/Users/dominikagajdova/Desktop/desktop/Projects/getmoments-sdk-ios/.build/index-build/artifacts/aws-sdk-ios-spm/AWSS3/AWSS3.xcframework",
+        "source" : {
+          "checksum" : "bb017dd3726ef20443c4bdfd171f852c35215939e751a0f8cf53c0c891df74f9",
+          "type" : "remote",
+          "url" : "https://releases.amplify.aws/aws-sdk-ios/AWSS3-2.41.0.zip"
+        },
+        "targetName" : "AWSS3"
+      },
+      {
+        "kind" : {
+          "xcframework" : {
+
+          }
+        },
+        "packageRef" : {
+          "identity" : "aws-sdk-ios-spm",
+          "kind" : "remoteSourceControl",
+          "location" : "https://github.com/aws-amplify/aws-sdk-ios-spm",
+          "name" : "AWSiOSSDKV2"
+        },
+        "path" : "/Users/dominikagajdova/Desktop/desktop/Projects/getmoments-sdk-ios/.build/index-build/artifacts/aws-sdk-ios-spm/AWSLogs/AWSLogs.xcframework",
+        "source" : {
+          "checksum" : "7c1d9386a69dbc6219eab60ba5ac0f55d09148fe76d3a9a6198cc0a30b774581",
+          "type" : "remote",
+          "url" : "https://releases.amplify.aws/aws-sdk-ios/AWSLogs-2.41.0.zip"
+        },
+        "targetName" : "AWSLogs"
+      },
+      {
+        "kind" : {
+          "xcframework" : {
+
+          }
+        },
+        "packageRef" : {
+          "identity" : "aws-sdk-ios-spm",
+          "kind" : "remoteSourceControl",
+          "location" : "https://github.com/aws-amplify/aws-sdk-ios-spm",
+          "name" : "AWSiOSSDKV2"
+        },
+        "path" : "/Users/dominikagajdova/Desktop/desktop/Projects/getmoments-sdk-ios/.build/index-build/artifacts/aws-sdk-ios-spm/AWSMobileClientXCF/AWSMobileClientXCF.xcframework",
+        "source" : {
+          "checksum" : "f7c99e4d1047782648a1d84e43675b4452055a86cc19b3aa30dbcb0b61d64383",
+          "type" : "remote",
+          "url" : "https://releases.amplify.aws/aws-sdk-ios/AWSMobileClientXCF-2.41.0.zip"
+        },
+        "targetName" : "AWSMobileClientXCF"
+      },
+      {
+        "kind" : {
+          "xcframework" : {
+
+          }
+        },
+        "packageRef" : {
+          "identity" : "aws-sdk-ios-spm",
+          "kind" : "remoteSourceControl",
+          "location" : "https://github.com/aws-amplify/aws-sdk-ios-spm",
+          "name" : "AWSiOSSDKV2"
+        },
+        "path" : "/Users/dominikagajdova/Desktop/desktop/Projects/getmoments-sdk-ios/.build/index-build/artifacts/aws-sdk-ios-spm/AWSComprehend/AWSComprehend.xcframework",
+        "source" : {
+          "checksum" : "969e7572d246ad2a87ba06211ac34c28b6fde837b6525bb47b1a6ac9ab87fe3e",
+          "type" : "remote",
+          "url" : "https://releases.amplify.aws/aws-sdk-ios/AWSComprehend-2.41.0.zip"
+        },
+        "targetName" : "AWSComprehend"
+      },
+      {
+        "kind" : {
+          "xcframework" : {
+
+          }
+        },
+        "packageRef" : {
+          "identity" : "aws-sdk-ios-spm",
+          "kind" : "remoteSourceControl",
+          "location" : "https://github.com/aws-amplify/aws-sdk-ios-spm",
+          "name" : "AWSiOSSDKV2"
+        },
+        "path" : "/Users/dominikagajdova/Desktop/desktop/Projects/getmoments-sdk-ios/.build/index-build/artifacts/aws-sdk-ios-spm/AWSChimeSDKIdentity/AWSChimeSDKIdentity.xcframework",
+        "source" : {
+          "checksum" : "b3fd2e6042f1ae2ac372cc669905c537e7b580ecb6919aab89f6158b198832dc",
+          "type" : "remote",
+          "url" : "https://releases.amplify.aws/aws-sdk-ios/AWSChimeSDKIdentity-2.41.0.zip"
+        },
+        "targetName" : "AWSChimeSDKIdentity"
+      },
+      {
+        "kind" : {
+          "xcframework" : {
+
+          }
+        },
+        "packageRef" : {
+          "identity" : "aws-sdk-ios-spm",
+          "kind" : "remoteSourceControl",
+          "location" : "https://github.com/aws-amplify/aws-sdk-ios-spm",
+          "name" : "AWSiOSSDKV2"
+        },
+        "path" : "/Users/dominikagajdova/Desktop/desktop/Projects/getmoments-sdk-ios/.build/index-build/artifacts/aws-sdk-ios-spm/AWSSimpleDB/AWSSimpleDB.xcframework",
+        "source" : {
+          "checksum" : "36a8012646bf3442d0b70d2fadbeac81623a501215eb10bf5f06359ec6305407",
+          "type" : "remote",
+          "url" : "https://releases.amplify.aws/aws-sdk-ios/AWSSimpleDB-2.41.0.zip"
+        },
+        "targetName" : "AWSSimpleDB"
+      },
+      {
+        "kind" : {
+          "xcframework" : {
+
+          }
+        },
+        "packageRef" : {
+          "identity" : "aws-sdk-ios-spm",
+          "kind" : "remoteSourceControl",
+          "location" : "https://github.com/aws-amplify/aws-sdk-ios-spm",
+          "name" : "AWSiOSSDKV2"
+        },
+        "path" : "/Users/dominikagajdova/Desktop/desktop/Projects/getmoments-sdk-ios/.build/index-build/artifacts/aws-sdk-ios-spm/AWSChimeSDKMessaging/AWSChimeSDKMessaging.xcframework",
+        "source" : {
+          "checksum" : "29250e734fde1f13e0a9203da3cceea1fc5ce84d562028d601db5ca16fe93e01",
+          "type" : "remote",
+          "url" : "https://releases.amplify.aws/aws-sdk-ios/AWSChimeSDKMessaging-2.41.0.zip"
+        },
+        "targetName" : "AWSChimeSDKMessaging"
+      },
+      {
+        "kind" : {
+          "xcframework" : {
+
+          }
+        },
+        "packageRef" : {
+          "identity" : "aws-sdk-ios-spm",
+          "kind" : "remoteSourceControl",
+          "location" : "https://github.com/aws-amplify/aws-sdk-ios-spm",
+          "name" : "AWSiOSSDKV2"
+        },
+        "path" : "/Users/dominikagajdova/Desktop/desktop/Projects/getmoments-sdk-ios/.build/index-build/artifacts/aws-sdk-ios-spm/AWSAPIGateway/AWSAPIGateway.xcframework",
+        "source" : {
+          "checksum" : "0758bee99cc91299d667eb3efbf17dd6c5bc3d32dd460d44d7e8dbc30bc82f1c",
+          "type" : "remote",
+          "url" : "https://releases.amplify.aws/aws-sdk-ios/AWSAPIGateway-2.41.0.zip"
+        },
+        "targetName" : "AWSAPIGateway"
+      },
+      {
+        "kind" : {
+          "xcframework" : {
+
+          }
+        },
+        "packageRef" : {
+          "identity" : "aws-sdk-ios-spm",
+          "kind" : "remoteSourceControl",
+          "location" : "https://github.com/aws-amplify/aws-sdk-ios-spm",
+          "name" : "AWSiOSSDKV2"
+        },
+        "path" : "/Users/dominikagajdova/Desktop/desktop/Projects/getmoments-sdk-ios/.build/index-build/artifacts/aws-sdk-ios-spm/AWSKinesisVideo/AWSKinesisVideo.xcframework",
+        "source" : {
+          "checksum" : "a909c4e29d65b3c7188975ecfd8b1de3727c927f9278c7d8a9bd19585fe1e516",
+          "type" : "remote",
+          "url" : "https://releases.amplify.aws/aws-sdk-ios/AWSKinesisVideo-2.41.0.zip"
+        },
+        "targetName" : "AWSKinesisVideo"
+      },
+      {
+        "kind" : {
+          "xcframework" : {
+
+          }
+        },
+        "packageRef" : {
+          "identity" : "aws-sdk-ios-spm",
+          "kind" : "remoteSourceControl",
+          "location" : "https://github.com/aws-amplify/aws-sdk-ios-spm",
+          "name" : "AWSiOSSDKV2"
+        },
+        "path" : "/Users/dominikagajdova/Desktop/desktop/Projects/getmoments-sdk-ios/.build/index-build/artifacts/aws-sdk-ios-spm/AWSTranscribeStreaming/AWSTranscribeStreaming.xcframework",
+        "source" : {
+          "checksum" : "69706894ace1e2586bb09fe3eba4b4d216c325c4d4bc1a3e24662f71263c20c1",
+          "type" : "remote",
+          "url" : "https://releases.amplify.aws/aws-sdk-ios/AWSTranscribeStreaming-2.41.0.zip"
+        },
+        "targetName" : "AWSTranscribeStreaming"
+      },
+      {
+        "kind" : {
+          "xcframework" : {
+
+          }
+        },
+        "packageRef" : {
+          "identity" : "aws-sdk-ios-spm",
+          "kind" : "remoteSourceControl",
+          "location" : "https://github.com/aws-amplify/aws-sdk-ios-spm",
+          "name" : "AWSiOSSDKV2"
+        },
+        "path" : "/Users/dominikagajdova/Desktop/desktop/Projects/getmoments-sdk-ios/.build/index-build/artifacts/aws-sdk-ios-spm/AWSLambda/AWSLambda.xcframework",
+        "source" : {
+          "checksum" : "789ce5058ebfa67dcd124d32ef3a371f370a450339b48cf4e71274e8a244a328",
+          "type" : "remote",
+          "url" : "https://releases.amplify.aws/aws-sdk-ios/AWSLambda-2.41.0.zip"
+        },
+        "targetName" : "AWSLambda"
+      },
+      {
+        "kind" : {
+          "xcframework" : {
+
+          }
+        },
+        "packageRef" : {
+          "identity" : "aws-sdk-ios-spm",
+          "kind" : "remoteSourceControl",
+          "location" : "https://github.com/aws-amplify/aws-sdk-ios-spm",
+          "name" : "AWSiOSSDKV2"
+        },
+        "path" : "/Users/dominikagajdova/Desktop/desktop/Projects/getmoments-sdk-ios/.build/index-build/artifacts/aws-sdk-ios-spm/AWSUserPoolsSignIn/AWSUserPoolsSignIn.xcframework",
+        "source" : {
+          "checksum" : "fcb227126239c3142a57571659d715cabe9cb4c57919cbf89c90447b575e82c9",
+          "type" : "remote",
+          "url" : "https://releases.amplify.aws/aws-sdk-ios/AWSUserPoolsSignIn-2.41.0.zip"
+        },
+        "targetName" : "AWSUserPoolsSignIn"
+      },
+      {
+        "kind" : {
+          "xcframework" : {
+
+          }
+        },
+        "packageRef" : {
+          "identity" : "aws-sdk-ios-spm",
+          "kind" : "remoteSourceControl",
+          "location" : "https://github.com/aws-amplify/aws-sdk-ios-spm",
+          "name" : "AWSiOSSDKV2"
+        },
+        "path" : "/Users/dominikagajdova/Desktop/desktop/Projects/getmoments-sdk-ios/.build/index-build/artifacts/aws-sdk-ios-spm/AWSTranscribe/AWSTranscribe.xcframework",
+        "source" : {
+          "checksum" : "bb8d63289a66430cda69b84cf51a472b55db3544ea99aad1d0027fb4bc51cbcd",
+          "type" : "remote",
+          "url" : "https://releases.amplify.aws/aws-sdk-ios/AWSTranscribe-2.41.0.zip"
+        },
+        "targetName" : "AWSTranscribe"
+      },
+      {
+        "kind" : {
+          "xcframework" : {
+
+          }
+        },
+        "packageRef" : {
+          "identity" : "aws-sdk-ios-spm",
+          "kind" : "remoteSourceControl",
+          "location" : "https://github.com/aws-amplify/aws-sdk-ios-spm",
+          "name" : "AWSiOSSDKV2"
+        },
+        "path" : "/Users/dominikagajdova/Desktop/desktop/Projects/getmoments-sdk-ios/.build/index-build/artifacts/aws-sdk-ios-spm/AWSConnectParticipant/AWSConnectParticipant.xcframework",
+        "source" : {
+          "checksum" : "51287068e6faeda5240563354939001e302694556240e4a4b374667e5c4d8f88",
+          "type" : "remote",
+          "url" : "https://releases.amplify.aws/aws-sdk-ios/AWSConnectParticipant-2.41.0.zip"
+        },
+        "targetName" : "AWSConnectParticipant"
+      },
+      {
+        "kind" : {
+          "xcframework" : {
+
+          }
+        },
+        "packageRef" : {
+          "identity" : "aws-sdk-ios-spm",
+          "kind" : "remoteSourceControl",
+          "location" : "https://github.com/aws-amplify/aws-sdk-ios-spm",
+          "name" : "AWSiOSSDKV2"
+        },
+        "path" : "/Users/dominikagajdova/Desktop/desktop/Projects/getmoments-sdk-ios/.build/index-build/artifacts/aws-sdk-ios-spm/AWSCore/AWSCore.xcframework",
+        "source" : {
+          "checksum" : "8a42c3da7efdc47b7b7e40a3cac0f1c29bc7bd0020d630fc1bd31e29caffdb3c",
+          "type" : "remote",
+          "url" : "https://releases.amplify.aws/aws-sdk-ios/AWSCore-2.41.0.zip"
+        },
+        "targetName" : "AWSCore"
+      },
+      {
+        "kind" : {
+          "xcframework" : {
+
+          }
+        },
+        "packageRef" : {
+          "identity" : "aws-sdk-ios-spm",
+          "kind" : "remoteSourceControl",
+          "location" : "https://github.com/aws-amplify/aws-sdk-ios-spm",
+          "name" : "AWSiOSSDKV2"
+        },
+        "path" : "/Users/dominikagajdova/Desktop/desktop/Projects/getmoments-sdk-ios/.build/index-build/artifacts/aws-sdk-ios-spm/AWSPolly/AWSPolly.xcframework",
+        "source" : {
+          "checksum" : "d885974c33d44236e385a399c55925d194dd105b9295c206502fe887952b5c9a",
+          "type" : "remote",
+          "url" : "https://releases.amplify.aws/aws-sdk-ios/AWSPolly-2.41.0.zip"
+        },
+        "targetName" : "AWSPolly"
+      },
+      {
+        "kind" : {
+          "xcframework" : {
+
+          }
+        },
+        "packageRef" : {
+          "identity" : "aws-sdk-ios-spm",
+          "kind" : "remoteSourceControl",
+          "location" : "https://github.com/aws-amplify/aws-sdk-ios-spm",
+          "name" : "AWSiOSSDKV2"
+        },
+        "path" : "/Users/dominikagajdova/Desktop/desktop/Projects/getmoments-sdk-ios/.build/index-build/artifacts/aws-sdk-ios-spm/AWSElasticLoadBalancing/AWSElasticLoadBalancing.xcframework",
+        "source" : {
+          "checksum" : "bbd3e570b07569a353a53171a6a684d44045259f13a4e46627bf342222a6c34d",
+          "type" : "remote",
+          "url" : "https://releases.amplify.aws/aws-sdk-ios/AWSElasticLoadBalancing-2.41.0.zip"
+        },
+        "targetName" : "AWSElasticLoadBalancing"
+      },
+      {
+        "kind" : {
+          "xcframework" : {
+
+          }
+        },
+        "packageRef" : {
+          "identity" : "aws-sdk-ios-spm",
+          "kind" : "remoteSourceControl",
+          "location" : "https://github.com/aws-amplify/aws-sdk-ios-spm",
+          "name" : "AWSiOSSDKV2"
+        },
+        "path" : "/Users/dominikagajdova/Desktop/desktop/Projects/getmoments-sdk-ios/.build/index-build/artifacts/aws-sdk-ios-spm/AWSAutoScaling/AWSAutoScaling.xcframework",
+        "source" : {
+          "checksum" : "01a2b1290c0958b424022c0577d0c929a94d3547cdeb476b21bfd07aeb602bef",
+          "type" : "remote",
+          "url" : "https://releases.amplify.aws/aws-sdk-ios/AWSAutoScaling-2.41.0.zip"
+        },
+        "targetName" : "AWSAutoScaling"
+      },
+      {
+        "kind" : {
+          "xcframework" : {
+
+          }
+        },
+        "packageRef" : {
+          "identity" : "aws-sdk-ios-spm",
+          "kind" : "remoteSourceControl",
+          "location" : "https://github.com/aws-amplify/aws-sdk-ios-spm",
+          "name" : "AWSiOSSDKV2"
+        },
+        "path" : "/Users/dominikagajdova/Desktop/desktop/Projects/getmoments-sdk-ios/.build/index-build/artifacts/aws-sdk-ios-spm/AWSKMS/AWSKMS.xcframework",
+        "source" : {
+          "checksum" : "4d8232c3634e18064472f9a19a92163a718bb1a6695bf19fc1bb008dbbf0c402",
+          "type" : "remote",
+          "url" : "https://releases.amplify.aws/aws-sdk-ios/AWSKMS-2.41.0.zip"
+        },
+        "targetName" : "AWSKMS"
+      },
+      {
+        "kind" : {
+          "xcframework" : {
+
+          }
+        },
+        "packageRef" : {
+          "identity" : "aws-sdk-ios-spm",
+          "kind" : "remoteSourceControl",
+          "location" : "https://github.com/aws-amplify/aws-sdk-ios-spm",
+          "name" : "AWSiOSSDKV2"
+        },
+        "path" : "/Users/dominikagajdova/Desktop/desktop/Projects/getmoments-sdk-ios/.build/index-build/artifacts/aws-sdk-ios-spm/AWSSageMakerRuntime/AWSSageMakerRuntime.xcframework",
+        "source" : {
+          "checksum" : "1d71f5b08a5c3a50f01b76e639e3e2102de3ec5f36b1434f6266b3f022329338",
+          "type" : "remote",
+          "url" : "https://releases.amplify.aws/aws-sdk-ios/AWSSageMakerRuntime-2.41.0.zip"
+        },
+        "targetName" : "AWSSageMakerRuntime"
+      },
+      {
+        "kind" : {
+          "xcframework" : {
+
+          }
+        },
+        "packageRef" : {
+          "identity" : "aws-sdk-ios-spm",
+          "kind" : "remoteSourceControl",
+          "location" : "https://github.com/aws-amplify/aws-sdk-ios-spm",
+          "name" : "AWSiOSSDKV2"
+        },
+        "path" : "/Users/dominikagajdova/Desktop/desktop/Projects/getmoments-sdk-ios/.build/index-build/artifacts/aws-sdk-ios-spm/AWSSES/AWSSES.xcframework",
+        "source" : {
+          "checksum" : "2cc3aaebea456ab3ae05825d03bc0090d71aa96eb8ccf131c4ba7b89e01b5098",
+          "type" : "remote",
+          "url" : "https://releases.amplify.aws/aws-sdk-ios/AWSSES-2.41.0.zip"
+        },
+        "targetName" : "AWSSES"
+      },
+      {
+        "kind" : {
+          "xcframework" : {
+
+          }
+        },
+        "packageRef" : {
+          "identity" : "aws-sdk-ios-spm",
+          "kind" : "remoteSourceControl",
+          "location" : "https://github.com/aws-amplify/aws-sdk-ios-spm",
+          "name" : "AWSiOSSDKV2"
+        },
+        "path" : "/Users/dominikagajdova/Desktop/desktop/Projects/getmoments-sdk-ios/.build/index-build/artifacts/aws-sdk-ios-spm/AWSTextract/AWSTextract.xcframework",
+        "source" : {
+          "checksum" : "835d4e9ca194c3e1e9aad6ddc72b3a33b3c2e32904f97cd47bf6f17285ea1a14",
+          "type" : "remote",
+          "url" : "https://releases.amplify.aws/aws-sdk-ios/AWSTextract-2.41.0.zip"
+        },
+        "targetName" : "AWSTextract"
+      },
+      {
+        "kind" : {
+          "xcframework" : {
+
+          }
+        },
+        "packageRef" : {
+          "identity" : "aws-sdk-ios-spm",
+          "kind" : "remoteSourceControl",
+          "location" : "https://github.com/aws-amplify/aws-sdk-ios-spm",
+          "name" : "AWSiOSSDKV2"
+        },
+        "path" : "/Users/dominikagajdova/Desktop/desktop/Projects/getmoments-sdk-ios/.build/index-build/artifacts/aws-sdk-ios-spm/AWSAuthCore/AWSAuthCore.xcframework",
+        "source" : {
+          "checksum" : "4a6cc38b908282dbadc534efa5e342babf0830a74f492486db66485e0d6a48eb",
+          "type" : "remote",
+          "url" : "https://releases.amplify.aws/aws-sdk-ios/AWSAuthCore-2.41.0.zip"
+        },
+        "targetName" : "AWSAuthCore"
+      },
+      {
+        "kind" : {
+          "xcframework" : {
+
+          }
+        },
+        "packageRef" : {
+          "identity" : "aws-sdk-ios-spm",
+          "kind" : "remoteSourceControl",
+          "location" : "https://github.com/aws-amplify/aws-sdk-ios-spm",
+          "name" : "AWSiOSSDKV2"
+        },
+        "path" : "/Users/dominikagajdova/Desktop/desktop/Projects/getmoments-sdk-ios/.build/index-build/artifacts/aws-sdk-ios-spm/AWSGoogleSignIn/AWSGoogleSignIn.xcframework",
+        "source" : {
+          "checksum" : "7054b1dcbba18ab7cca253de0b64ba7cac9698c963b0ccbcf311280b9502b547",
+          "type" : "remote",
+          "url" : "https://releases.amplify.aws/aws-sdk-ios/AWSGoogleSignIn-2.41.0.zip"
+        },
+        "targetName" : "AWSGoogleSignIn"
+      },
+      {
+        "kind" : {
+          "xcframework" : {
+
+          }
+        },
+        "packageRef" : {
+          "identity" : "aws-sdk-ios-spm",
+          "kind" : "remoteSourceControl",
+          "location" : "https://github.com/aws-amplify/aws-sdk-ios-spm",
+          "name" : "AWSiOSSDKV2"
+        },
+        "path" : "/Users/dominikagajdova/Desktop/desktop/Projects/getmoments-sdk-ios/.build/index-build/artifacts/aws-sdk-ios-spm/AWSCognitoIdentityProviderASF/AWSCognitoIdentityProviderASF.xcframework",
+        "source" : {
+          "checksum" : "1171b85fc49464118b8bca6c9cfb529805eb207f4efc63e1127370dba5d11a30",
+          "type" : "remote",
+          "url" : "https://releases.amplify.aws/aws-sdk-ios/AWSCognitoIdentityProviderASF-2.41.0.zip"
+        },
+        "targetName" : "AWSCognitoIdentityProviderASF"
+      },
+      {
+        "kind" : {
+          "xcframework" : {
+
+          }
+        },
+        "packageRef" : {
+          "identity" : "aws-sdk-ios-spm",
+          "kind" : "remoteSourceControl",
+          "location" : "https://github.com/aws-amplify/aws-sdk-ios-spm",
+          "name" : "AWSiOSSDKV2"
+        },
+        "path" : "/Users/dominikagajdova/Desktop/desktop/Projects/getmoments-sdk-ios/.build/index-build/artifacts/aws-sdk-ios-spm/AWSEC2/AWSEC2.xcframework",
+        "source" : {
+          "checksum" : "3b44e7af8950509ada99de3dc69659dab0d75a224f37c888810cade48bfed10e",
+          "type" : "remote",
+          "url" : "https://releases.amplify.aws/aws-sdk-ios/AWSEC2-2.41.0.zip"
+        },
+        "targetName" : "AWSEC2"
+      },
+      {
+        "kind" : {
+          "xcframework" : {
+
+          }
+        },
+        "packageRef" : {
+          "identity" : "aws-sdk-ios-spm",
+          "kind" : "remoteSourceControl",
+          "location" : "https://github.com/aws-amplify/aws-sdk-ios-spm",
+          "name" : "AWSiOSSDKV2"
+        },
+        "path" : "/Users/dominikagajdova/Desktop/desktop/Projects/getmoments-sdk-ios/.build/index-build/artifacts/aws-sdk-ios-spm/AWSPinpoint/AWSPinpoint.xcframework",
+        "source" : {
+          "checksum" : "3e2822d923f3e441e657c682a20a9ad3ebaa629676d2a172dbbc75f5396a6fab",
+          "type" : "remote",
+          "url" : "https://releases.amplify.aws/aws-sdk-ios/AWSPinpoint-2.41.0.zip"
+        },
+        "targetName" : "AWSPinpoint"
+      },
+      {
+        "kind" : {
+          "xcframework" : {
+
+          }
+        },
+        "packageRef" : {
+          "identity" : "aws-sdk-ios-spm",
+          "kind" : "remoteSourceControl",
+          "location" : "https://github.com/aws-amplify/aws-sdk-ios-spm",
+          "name" : "AWSiOSSDKV2"
+        },
+        "path" : "/Users/dominikagajdova/Desktop/desktop/Projects/getmoments-sdk-ios/.build/index-build/artifacts/aws-sdk-ios-spm/AWSIoT/AWSIoT.xcframework",
+        "source" : {
+          "checksum" : "e563b9e9c1bdefad41bfecaddd4bd1002cb26d7d5fe9fcf8931234fbdd9a2255",
+          "type" : "remote",
+          "url" : "https://releases.amplify.aws/aws-sdk-ios/AWSIoT-2.41.0.zip"
+        },
+        "targetName" : "AWSIoT"
+      },
+      {
+        "kind" : {
+          "xcframework" : {
+
+          }
+        },
+        "packageRef" : {
+          "identity" : "aws-sdk-ios-spm",
+          "kind" : "remoteSourceControl",
+          "location" : "https://github.com/aws-amplify/aws-sdk-ios-spm",
+          "name" : "AWSiOSSDKV2"
+        },
+        "path" : "/Users/dominikagajdova/Desktop/desktop/Projects/getmoments-sdk-ios/.build/index-build/artifacts/aws-sdk-ios-spm/AWSTranslate/AWSTranslate.xcframework",
+        "source" : {
+          "checksum" : "2b9455a2c750fbb651294967908c9fc22dd4036e30e8dcc601cd25736e4248e3",
+          "type" : "remote",
+          "url" : "https://releases.amplify.aws/aws-sdk-ios/AWSTranslate-2.41.0.zip"
+        },
+        "targetName" : "AWSTranslate"
+      },
+      {
+        "kind" : {
+          "xcframework" : {
+
+          }
+        },
+        "packageRef" : {
+          "identity" : "aws-sdk-ios-spm",
+          "kind" : "remoteSourceControl",
+          "location" : "https://github.com/aws-amplify/aws-sdk-ios-spm",
+          "name" : "AWSiOSSDKV2"
+        },
+        "path" : "/Users/dominikagajdova/Desktop/desktop/Projects/getmoments-sdk-ios/.build/index-build/artifacts/aws-sdk-ios-spm/AWSFacebookSignIn/AWSFacebookSignIn.xcframework",
+        "source" : {
+          "checksum" : "1c39bbf5f19db61f0e8d5ad4c69af968fb58b486a78b243d465cc3c60c3e1f2d",
+          "type" : "remote",
+          "url" : "https://releases.amplify.aws/aws-sdk-ios/AWSFacebookSignIn-2.41.0.zip"
+        },
+        "targetName" : "AWSFacebookSignIn"
+      },
+      {
+        "kind" : {
+          "xcframework" : {
+
+          }
+        },
+        "packageRef" : {
+          "identity" : "aws-sdk-ios-spm",
+          "kind" : "remoteSourceControl",
+          "location" : "https://github.com/aws-amplify/aws-sdk-ios-spm",
+          "name" : "AWSiOSSDKV2"
+        },
+        "path" : "/Users/dominikagajdova/Desktop/desktop/Projects/getmoments-sdk-ios/.build/index-build/artifacts/aws-sdk-ios-spm/AWSAppleSignIn/AWSAppleSignIn.xcframework",
+        "source" : {
+          "checksum" : "07cba9e2138ec98d0b8d70f21c9ae812cfca65dabb72fea50c011bb21ac8fada",
+          "type" : "remote",
+          "url" : "https://releases.amplify.aws/aws-sdk-ios/AWSAppleSignIn-2.41.0.zip"
+        },
+        "targetName" : "AWSAppleSignIn"
+      },
+      {
+        "kind" : {
+          "xcframework" : {
+
+          }
+        },
+        "packageRef" : {
+          "identity" : "aws-sdk-ios-spm",
+          "kind" : "remoteSourceControl",
+          "location" : "https://github.com/aws-amplify/aws-sdk-ios-spm",
+          "name" : "AWSiOSSDKV2"
+        },
+        "path" : "/Users/dominikagajdova/Desktop/desktop/Projects/getmoments-sdk-ios/.build/index-build/artifacts/aws-sdk-ios-spm/AWSCognitoIdentityProvider/AWSCognitoIdentityProvider.xcframework",
+        "source" : {
+          "checksum" : "bedd65dca74dd4fdf649b9d29c31e74637f839c0f73e63999d30ca675973f792",
+          "type" : "remote",
+          "url" : "https://releases.amplify.aws/aws-sdk-ios/AWSCognitoIdentityProvider-2.41.0.zip"
+        },
+        "targetName" : "AWSCognitoIdentityProvider"
+      },
+      {
+        "kind" : {
+          "xcframework" : {
+
+          }
+        },
+        "packageRef" : {
+          "identity" : "aws-sdk-ios-spm",
+          "kind" : "remoteSourceControl",
+          "location" : "https://github.com/aws-amplify/aws-sdk-ios-spm",
+          "name" : "AWSiOSSDKV2"
+        },
+        "path" : "/Users/dominikagajdova/Desktop/desktop/Projects/getmoments-sdk-ios/.build/index-build/artifacts/aws-sdk-ios-spm/AWSCognitoAuth/AWSCognitoAuth.xcframework",
+        "source" : {
+          "checksum" : "a920cae18da05be6aa4b62a9c184dfaf36285cd8262dca2bfa428482f688df5c",
+          "type" : "remote",
+          "url" : "https://releases.amplify.aws/aws-sdk-ios/AWSCognitoAuth-2.41.0.zip"
+        },
+        "targetName" : "AWSCognitoAuth"
+      },
+      {
+        "kind" : {
+          "xcframework" : {
+
+          }
+        },
+        "packageRef" : {
+          "identity" : "aws-sdk-ios-spm",
+          "kind" : "remoteSourceControl",
+          "location" : "https://github.com/aws-amplify/aws-sdk-ios-spm",
+          "name" : "AWSiOSSDKV2"
+        },
+        "path" : "/Users/dominikagajdova/Desktop/desktop/Projects/getmoments-sdk-ios/.build/index-build/artifacts/aws-sdk-ios-spm/AWSKinesis/AWSKinesis.xcframework",
+        "source" : {
+          "checksum" : "1c24ba5ab0d323f06c41f0eb8929e080a9d72c4c8ca71208c2ec2d8a3a36c902",
+          "type" : "remote",
+          "url" : "https://releases.amplify.aws/aws-sdk-ios/AWSKinesis-2.41.0.zip"
+        },
+        "targetName" : "AWSKinesis"
+      },
+      {
+        "kind" : {
+          "xcframework" : {
+
+          }
+        },
+        "packageRef" : {
+          "identity" : "aws-sdk-ios-spm",
+          "kind" : "remoteSourceControl",
+          "location" : "https://github.com/aws-amplify/aws-sdk-ios-spm",
+          "name" : "AWSiOSSDKV2"
+        },
+        "path" : "/Users/dominikagajdova/Desktop/desktop/Projects/getmoments-sdk-ios/.build/index-build/artifacts/aws-sdk-ios-spm/AWSKinesisVideoWebRTCStorage/AWSKinesisVideoWebRTCStorage.xcframework",
+        "source" : {
+          "checksum" : "006eaa2bd14f5c154f75b00632fd0b7e9d414df653b3c64eaaba6da7329ac579",
+          "type" : "remote",
+          "url" : "https://releases.amplify.aws/aws-sdk-ios/AWSKinesisVideoWebRTCStorage-2.41.0.zip"
+        },
+        "targetName" : "AWSKinesisVideoWebRTCStorage"
+      },
+      {
+        "kind" : {
+          "xcframework" : {
+
+          }
+        },
+        "packageRef" : {
+          "identity" : "aws-sdk-ios-spm",
+          "kind" : "remoteSourceControl",
+          "location" : "https://github.com/aws-amplify/aws-sdk-ios-spm",
+          "name" : "AWSiOSSDKV2"
+        },
+        "path" : "/Users/dominikagajdova/Desktop/desktop/Projects/getmoments-sdk-ios/.build/index-build/artifacts/aws-sdk-ios-spm/AWSLocationXCF/AWSLocationXCF.xcframework",
+        "source" : {
+          "checksum" : "4faf40a5e01edcbaf5ae055ee7e39c6cc412ec9cbda7e8f79f68d768919d6732",
+          "type" : "remote",
+          "url" : "https://releases.amplify.aws/aws-sdk-ios/AWSLocationXCF-2.41.0.zip"
+        },
+        "targetName" : "AWSLocationXCF"
+      },
+      {
+        "kind" : {
+          "xcframework" : {
+
+          }
+        },
+        "packageRef" : {
+          "identity" : "aws-sdk-ios-spm",
+          "kind" : "remoteSourceControl",
+          "location" : "https://github.com/aws-amplify/aws-sdk-ios-spm",
+          "name" : "AWSiOSSDKV2"
+        },
+        "path" : "/Users/dominikagajdova/Desktop/desktop/Projects/getmoments-sdk-ios/.build/index-build/artifacts/aws-sdk-ios-spm/AWSSNS/AWSSNS.xcframework",
+        "source" : {
+          "checksum" : "2fd65f7749498a8da2ca04d199af82022cc68e152231aa111727217a2d6e8e87",
+          "type" : "remote",
+          "url" : "https://releases.amplify.aws/aws-sdk-ios/AWSSNS-2.41.0.zip"
+        },
+        "targetName" : "AWSSNS"
+      },
+      {
+        "kind" : {
+          "xcframework" : {
+
+          }
+        },
+        "packageRef" : {
+          "identity" : "aws-sdk-ios-spm",
+          "kind" : "remoteSourceControl",
+          "location" : "https://github.com/aws-amplify/aws-sdk-ios-spm",
+          "name" : "AWSiOSSDKV2"
+        },
+        "path" : "/Users/dominikagajdova/Desktop/desktop/Projects/getmoments-sdk-ios/.build/index-build/artifacts/aws-sdk-ios-spm/AWSCloudWatch/AWSCloudWatch.xcframework",
+        "source" : {
+          "checksum" : "8eebeac0455941d32005f6833b19dcdcba6b8e8f602e75de5f279d9a5fe336d4",
+          "type" : "remote",
+          "url" : "https://releases.amplify.aws/aws-sdk-ios/AWSCloudWatch-2.41.0.zip"
+        },
+        "targetName" : "AWSCloudWatch"
+      },
+      {
+        "kind" : {
+          "xcframework" : {
+
+          }
+        },
+        "packageRef" : {
+          "identity" : "aws-sdk-ios-spm",
+          "kind" : "remoteSourceControl",
+          "location" : "https://github.com/aws-amplify/aws-sdk-ios-spm",
+          "name" : "AWSiOSSDKV2"
+        },
+        "path" : "/Users/dominikagajdova/Desktop/desktop/Projects/getmoments-sdk-ios/.build/index-build/artifacts/aws-sdk-ios-spm/AWSDynamoDB/AWSDynamoDB.xcframework",
+        "source" : {
+          "checksum" : "e229c40dcd8f9e516f1da045a3ac23d001a53d217f9af6421bbce320a9b978cf",
+          "type" : "remote",
+          "url" : "https://releases.amplify.aws/aws-sdk-ios/AWSDynamoDB-2.41.0.zip"
+        },
+        "targetName" : "AWSDynamoDB"
+      },
+      {
+        "kind" : {
+          "xcframework" : {
+
+          }
+        },
+        "packageRef" : {
+          "identity" : "aws-sdk-ios-spm",
+          "kind" : "remoteSourceControl",
+          "location" : "https://github.com/aws-amplify/aws-sdk-ios-spm",
+          "name" : "AWSiOSSDKV2"
+        },
+        "path" : "/Users/dominikagajdova/Desktop/desktop/Projects/getmoments-sdk-ios/.build/index-build/artifacts/aws-sdk-ios-spm/AWSConnect/AWSConnect.xcframework",
+        "source" : {
+          "checksum" : "4d56f833d37c31ea3fa653d5cc32b52c6bd16da2bf833880d20852558be15828",
+          "type" : "remote",
+          "url" : "https://releases.amplify.aws/aws-sdk-ios/AWSConnect-2.41.0.zip"
+        },
+        "targetName" : "AWSConnect"
+      },
+      {
+        "kind" : {
+          "xcframework" : {
+
+          }
+        },
+        "packageRef" : {
+          "identity" : "aws-sdk-ios-spm",
+          "kind" : "remoteSourceControl",
+          "location" : "https://github.com/aws-amplify/aws-sdk-ios-spm",
+          "name" : "AWSiOSSDKV2"
+        },
+        "path" : "/Users/dominikagajdova/Desktop/desktop/Projects/getmoments-sdk-ios/.build/index-build/artifacts/aws-sdk-ios-spm/AWSLex/AWSLex.xcframework",
+        "source" : {
+          "checksum" : "49b7c01c8844f35f6bd0f863a18e3ae783f47d6b4f88273c9e7e4847f8b1b456",
+          "type" : "remote",
+          "url" : "https://releases.amplify.aws/aws-sdk-ios/AWSLex-2.41.0.zip"
+        },
+        "targetName" : "AWSLex"
+      },
+      {
+        "kind" : {
+          "xcframework" : {
+
+          }
+        },
+        "packageRef" : {
+          "identity" : "aws-sdk-ios-spm",
+          "kind" : "remoteSourceControl",
+          "location" : "https://github.com/aws-amplify/aws-sdk-ios-spm",
+          "name" : "AWSiOSSDKV2"
+        },
+        "path" : "/Users/dominikagajdova/Desktop/desktop/Projects/getmoments-sdk-ios/.build/index-build/artifacts/aws-sdk-ios-spm/AWSKinesisVideoArchivedMedia/AWSKinesisVideoArchivedMedia.xcframework",
+        "source" : {
+          "checksum" : "476c0f55b35cf6ec86f23a73a81aae2acba648085ef825e14de3ebce7799fbc7",
+          "type" : "remote",
+          "url" : "https://releases.amplify.aws/aws-sdk-ios/AWSKinesisVideoArchivedMedia-2.41.0.zip"
+        },
+        "targetName" : "AWSKinesisVideoArchivedMedia"
+      },
+      {
+        "kind" : {
+          "xcframework" : {
+
+          }
+        },
+        "packageRef" : {
+          "identity" : "aws-sdk-ios-spm",
+          "kind" : "remoteSourceControl",
+          "location" : "https://github.com/aws-amplify/aws-sdk-ios-spm",
+          "name" : "AWSiOSSDKV2"
+        },
+        "path" : "/Users/dominikagajdova/Desktop/desktop/Projects/getmoments-sdk-ios/.build/index-build/artifacts/aws-sdk-ios-spm/AWSRekognition/AWSRekognition.xcframework",
+        "source" : {
+          "checksum" : "65894cf42538a9e6a7ce557f5993ca0c19b2e29f2cf864c4d5a5ff05d25a5aff",
+          "type" : "remote",
+          "url" : "https://releases.amplify.aws/aws-sdk-ios/AWSRekognition-2.41.0.zip"
+        },
+        "targetName" : "AWSRekognition"
+      },
+      {
+        "kind" : {
+          "xcframework" : {
+
+          }
+        },
+        "packageRef" : {
+          "identity" : "aws-sdk-ios-spm",
+          "kind" : "remoteSourceControl",
+          "location" : "https://github.com/aws-amplify/aws-sdk-ios-spm",
+          "name" : "AWSiOSSDKV2"
+        },
+        "path" : "/Users/dominikagajdova/Desktop/desktop/Projects/getmoments-sdk-ios/.build/index-build/artifacts/aws-sdk-ios-spm/AWSAuthUI/AWSAuthUI.xcframework",
+        "source" : {
+          "checksum" : "2af24e2fa30984b87b984d6d6bf77b2cc64d3f9b449436c073478c1342b6505f",
+          "type" : "remote",
+          "url" : "https://releases.amplify.aws/aws-sdk-ios/AWSAuthUI-2.41.0.zip"
+        },
+        "targetName" : "AWSAuthUI"
+      },
+      {
+        "kind" : {
+          "xcframework" : {
+
+          }
+        },
+        "packageRef" : {
+          "identity" : "getmoments-sdk-ios",
+          "kind" : "root",
+          "location" : "/Users/dominikagajdova/Desktop/desktop/Projects/getmoments-sdk-ios",
+          "name" : "getmoments-sdk-ios"
+        },
+        "path" : "/Users/dominikagajdova/Desktop/desktop/Projects/getmoments-sdk-ios/Lottie-Static.xcframework",
+        "source" : {
+          "type" : "local"
+        },
+        "targetName" : "Lottie"
+      },
+      {
+        "kind" : {
+          "xcframework" : {
+
+          }
+        },
+        "packageRef" : {
+          "identity" : "getmoments-sdk-ios",
+          "kind" : "root",
+          "location" : "/Users/dominikagajdova/Desktop/desktop/Projects/getmoments-sdk-ios",
+          "name" : "getmoments-sdk-ios"
+        },
+        "path" : "/Users/dominikagajdova/Desktop/desktop/Projects/getmoments-sdk-ios/GetMoments.xcframework",
+        "source" : {
+          "type" : "local"
+        },
+        "targetName" : "GetMoments"
+      },
+      {
+        "kind" : {
+          "xcframework" : {
+
+          }
+        },
+        "packageRef" : {
+          "identity" : "getmoments-sdk-ios",
+          "kind" : "root",
+          "location" : "/Users/dominikagajdova/Desktop/desktop/Projects/getmoments-sdk-ios",
+          "name" : "getmoments-sdk-ios"
+        },
+        "path" : "/Users/dominikagajdova/Desktop/desktop/Projects/getmoments-sdk-ios/Nuke.xcframework",
+        "source" : {
+          "type" : "local"
+        },
+        "targetName" : "Nuke"
+      }
+    ],
+    "dependencies" : [
+      {
+        "basedOn" : null,
+        "packageRef" : {
+          "identity" : "appauth-ios",
+          "kind" : "remoteSourceControl",
+          "location" : "https://github.com/openid/AppAuth-iOS.git",
+          "name" : "AppAuth"
+        },
+        "state" : {
+          "checkoutState" : {
+            "revision" : "2781038865a80e2c425a1da12cc1327bcd56501f",
+            "version" : "1.7.6"
+          },
+          "name" : "sourceControlCheckout"
+        },
+        "subpath" : "AppAuth-iOS"
+      },
+      {
+        "basedOn" : null,
+        "packageRef" : {
+          "identity" : "aws-sdk-ios-spm",
+          "kind" : "remoteSourceControl",
+          "location" : "https://github.com/aws-amplify/aws-sdk-ios-spm",
+          "name" : "AWSiOSSDKV2"
+        },
+        "state" : {
+          "checkoutState" : {
+            "revision" : "f2e9fbed08dd14a962f8d62d7e302d73b9ecb429",
+            "version" : "2.41.0"
+          },
+          "name" : "sourceControlCheckout"
+        },
+        "subpath" : "aws-sdk-ios-spm"
+      },
+      {
+        "basedOn" : null,
+        "packageRef" : {
+          "identity" : "googlesignin-ios",
+          "kind" : "remoteSourceControl",
+          "location" : "https://github.com/google/GoogleSignIn-iOS",
+          "name" : "GoogleSignIn"
+        },
+        "state" : {
+          "checkoutState" : {
+            "revision" : "a7965d134c5d3567026c523e0a8a583f73b62b0d",
+            "version" : "7.1.0"
+          },
+          "name" : "sourceControlCheckout"
+        },
+        "subpath" : "GoogleSignIn-iOS"
+      },
+      {
+        "basedOn" : null,
+        "packageRef" : {
+          "identity" : "gtm-session-fetcher",
+          "kind" : "remoteSourceControl",
+          "location" : "https://github.com/google/gtm-session-fetcher.git",
+          "name" : "GTMSessionFetcher"
+        },
+        "state" : {
+          "checkoutState" : {
+            "revision" : "a2ab612cb980066ee56d90d60d8462992c07f24b",
+            "version" : "3.5.0"
+          },
+          "name" : "sourceControlCheckout"
+        },
+        "subpath" : "gtm-session-fetcher"
+      },
+      {
+        "basedOn" : null,
+        "packageRef" : {
+          "identity" : "gtmappauth",
+          "kind" : "remoteSourceControl",
+          "location" : "https://github.com/google/GTMAppAuth.git",
+          "name" : "GTMAppAuth"
+        },
+        "state" : {
+          "checkoutState" : {
+            "revision" : "5d7d66f647400952b1758b230e019b07c0b4b22a",
+            "version" : "4.1.1"
+          },
+          "name" : "sourceControlCheckout"
+        },
+        "subpath" : "GTMAppAuth"
+      },
+      {
+        "basedOn" : null,
+        "packageRef" : {
+          "identity" : "smoothgradient",
+          "kind" : "remoteSourceControl",
+          "location" : "https://github.com/raymondjavaxx/SmoothGradient",
+          "name" : "SmoothGradient"
+        },
+        "state" : {
+          "checkoutState" : {
+            "revision" : "77ac160533ce312f92b566754731e07b20315a41",
+            "version" : "1.0.1"
+          },
+          "name" : "sourceControlCheckout"
+        },
+        "subpath" : "SmoothGradient"
+      }
+    ],
+    "prebuilts" : [
+
+    ]
+  },
+  "version" : 7
+}

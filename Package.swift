@@ -24,6 +24,7 @@ let package = Package(
             dependencies: [
                 "GetMoments",
                 "Nuke",
+                "Lottie",
                 .product(name: "GoogleSignIn", package: "GoogleSignIn-iOS"),
                 .product(name: "AWSCore", package: "aws-sdk-ios-spm"),
                 .product(name: "AWSS3", package: "aws-sdk-ios-spm"),
@@ -41,6 +42,10 @@ let package = Package(
         .binaryTarget(
             name: "Nuke",
             path: "Nuke.xcframework",
+        ),
+        .binaryTarget(
+            name: "Lottie",
+            path: "Lottie-Static.xcframework",
         ),
     ]
 )

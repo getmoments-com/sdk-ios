@@ -1,6 +1,6 @@
 Pod::Spec.new do |spec|
   spec.name                = "GetMoments"
-  spec.version             = "3.7.0"
+  spec.version             = "3.7.2"
   spec.license             = { :type => 'Custom', :file => 'LICENCE.md' }
   spec.homepage            = "https://getmoments.com"
   spec.author              = { "dv" => "david.vadura@evolwings.net" }
@@ -8,7 +8,7 @@ Pod::Spec.new do |spec|
   spec.source              = { :git => "https://git.ximilar.com/getmoments/mobile/ios-sdk.git", :tag => "#{spec.version}" }
   spec.platform            = :ios, '15.6'
   spec.readme              = 'README.md'
-  spec.vendored_frameworks = ['GetMoments.xcframework', 'Nuke.xcframework']
+  spec.vendored_frameworks = ['GetMoments.xcframework', 'Nuke.xcframework', 'Lottie-Static.xcframework']
   spec.libraries           = 'sqlite3'
   spec.resources           = ['GetMoments.bundle']
   spec.dependency 'GoogleSignIn', '~> 7.1.0'
