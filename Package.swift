@@ -47,8 +47,8 @@ let package = Package(
         ),
         .binaryTarget(
             name: "Lottie",
-            url: "https://git.ximilar.com/getmoments-public/mobile/getmoments-sdk-ios/-/releases/3.7.2/downloads/Lottie-Static.xcframework.zip",
-            checksum: "68f4f5ad5aa8c081465ab0bc6e17868670c518d6a5285653475c6d27d189d0da"
+            url: "https://git.ximilar.com/getmoments-public/mobile/getmoments-sdk-ios/-/releases/3.7.2/downloads/Lottie.xcframework.zip",
+            checksum: "c0692d6c3c6fc84b04df5a956d68fff5a9378b7a7d212467a0a6192ad45a4679"
         ),
     ]
 )
