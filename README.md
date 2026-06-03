@@ -18,7 +18,12 @@ After the repository is fetched, add `GetMoments.bundle` to your _Copy Bundle Re
 Add 'GetMoments' dependency into your Podfile:
 
 ```ruby
-pod 'GetMoments', :source => 'git@git.ximilar.com:getmoments-public/mobile/getmoments-sdk-ios.git'
+source 'https://cdn.cocoapods.org/'
+# Add getmoments repository as pod source
+source 'git@git.ximilar.com:getmoments-public/mobile/getmoments-sdk-ios.git'
+
+# add GetMoments pod
+pod 'GetMoments'
 ```
 
 ## Integration steps
