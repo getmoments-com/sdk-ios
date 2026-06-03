@@ -1,6 +1,7 @@
 # Build artifacts — distributed via GitLab release attachments, not git.
 GetMoments.xcframework/
 Nuke.xcframework/
+Lottie.xcframework/
 *.xcframework.zip
 GetMoments-*.zip
 
