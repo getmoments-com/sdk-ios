@@ -1,39 +1,45 @@
 # Get Moments SDK (GMSDK) Integration Guide
 
 ## Requirements
+
 - iOS 15.0 or later
-- Xcode 26.3 or later
+- Xcode 26.4 or later
 
 ## Installation
 
 ### Swift Package Manager
+
 Add this repository url to your project SPM dependencies. All other dependencies will be downloaded automatically.
 
-After the repository is fetched, add `GetMoments.bundle` to your *Copy Bundle Resources* phase.
+After the repository is fetched, add `GetMoments.bundle` to your _Copy Bundle Resources_ phase.
 
 ### CocoaPods
+
 Add 'GetMoments' dependency into your Podfile:
+
 ```ruby
-pod 'GetMoments'
+pod 'GetMoments', :source => 'git@git.ximilar.com:getmoments-public/mobile/getmoments-sdk-ios.git'
 ```
 
 ## Integration steps
 
 ### Step-by-step
+
 - Add 'GetMoments' dependency with preferred distribution method.
 - Configure privacy-sensitive usage description in apps Info.plist:
-    - NSPhotoLibraryUsageDescription - access to users photo gallery
-    - NSCameraUsageDescription - access to camera for recording videos
-    - NSMicrophoneUsageDescription - access to microphone for recording videos with audio
+  - NSPhotoLibraryUsageDescription - access to users photo gallery
+  - NSCameraUsageDescription - access to camera for recording videos
+  - NSMicrophoneUsageDescription - access to microphone for recording videos with audio
 - Add key 'CFBundleAllowMixedLocalizations' and set value to YES. This enables the static framework to retrieve localized strings from it's bundle.
 - Add 'Sign in with Apple' into app capabilities.
 - Add URL Types in project configuration:
-    - com.googleusercontent.apps.130734831164-48pa119m42s7c9mf2udf3gs7g29fsdfo
+  - com.googleusercontent.apps.130734831164-48pa119m42s7c9mf2udf3gs7g29fsdfo
 - Import GetMoments and create either GMApp (SwiftUI) or GMViewController (UIKit) and present the view in your App (preferable as fullscreen cover).
-- Call method `GMSDK.initLibrary` to initialize the SDK after start (usually in `UIApplicationDelegate.didFinishLaunchingWithOptions`). 
+- Call method `GMSDK.initLibrary` to initialize the SDK after start (usually in `UIApplicationDelegate.didFinishLaunchingWithOptions`).
 - That's it -> build and run the app.
 
 ### Info.plist properties
+
 As specified in the step-by-step guide above, these fields need to be in your projects Info.plist file for GMSDK to work properly.
 
 ```xml
@@ -51,11 +57,14 @@ As specified in the step-by-step guide above, these fields need to be in your pr
 ```
 
 ### URL Scheme
+
 **This configuration is required only if your app isn't using SSO (specified below).** Add the following URL Type in your project configuration (Target > Info > URL Types):
+
 - **Identifier:** Google OAuth
 - **URL Schemes:** `com.googleusercontent.apps.130734831164-48pa119m42s7c9mf2udf3gs7g29fsdfo`
 
 ### Handle deep links
+
 Enable deep linking into specific SDK screens:
 
 ```swift
@@ -73,6 +82,7 @@ func application(
 For SwiftUI, deep links are automatically handled by `GMView` via `.onOpenURL` and `.onContinueUserActivity`.
 
 ### Register orientation changes
+
 Support orientation changes in the SDK:
 
 ```swift
@@ -85,9 +95,11 @@ func application(
 ```
 
 ### SSO
+
 To skip login inside GMSDK, you can supply a user configuration object to SDK initLibrary method that will be used to automatically authenticate the user (skipping login/registration screens).
 
 Use `UserConfiguration` for external authentication and user identification:
+
 ```swift
 let userConfig = UserConfiguration(
     userId: "user123",
@@ -99,6 +111,7 @@ let userConfig = UserConfiguration(
 ```
 
 **Properties:**
+
 - `userId: String` (required) - Unique string identifying the user
 - `token: String?` - Token for optional verification with your backend
 - `firstName: String?` - User's first name
@@ -119,7 +132,7 @@ struct MyApp: App {
         // Initialize the SDK
         GMSDK.initLibrary(appId: "your-app-id")
     }
-    
+
     var body: some Scene {
         WindowGroup {
             ContentView()
@@ -129,7 +142,7 @@ struct MyApp: App {
 
 struct ContentView: View {
     @State private var showGetMoments = false
-    
+
     var body: some View {
         Button("Open Get Moments") {
             showGetMoments = true
@@ -170,6 +183,7 @@ class ViewController: UIViewController {
 ```
 
 ## Customization (optional)
+
 The SDK supports customization to match the client apps appearance. Use `UIConfiguration` to customize the SDK's appearance:
 
 ```swift
@@ -179,19 +193,22 @@ let uiConfig = UIConfiguration(
     background: UIImage(named: "AppBackground")
 )
 ```
+
 Parameters are:
-- *colorPaletteJson: Data/NSData* with contents of color palette JSON
-- *headerLogo: UIImage* with client logo displayed on Profile screen
-- *background: UIImage* with background (visible on all screens in the SDK)
+
+- _colorPaletteJson: Data/NSData_ with contents of color palette JSON
+- _headerLogo: UIImage_ with client logo displayed on Profile screen
+- _background: UIImage_ with background (visible on all screens in the SDK)
 
 Provided images can have both dark and light variant. The simplest way is using xcassets bundle,
 where each image can natively have a light/dark image variant. Then use `UIImage(named:)` constructor.
 
 To customize icons, you can create your own assets catalogue hosted in your app and add icons that will replaces Get Moments icons.
 Get Moments is using namespaces
-* icon
-* image
-* social
+
+- icon
+- image
+- social
 
 This approach offers an alternative way of defining headerLogo and background as image/gm_logo and image/gm_default.
 
