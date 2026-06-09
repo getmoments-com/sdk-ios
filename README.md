@@ -99,9 +99,9 @@ func application(
 }
 ```
 
-### SSO
+### User configuration & SSO
 
-To skip login inside GMSDK, you can supply a user configuration object to SDK initLibrary method that will be used to automatically authenticate the user (skipping login/registration screens).
+Supply a user configuration object to GMSDK initLibrary method to identify user. Use the auto login property to use sso login and automatically authenticate the user (skipping login/registration screens).
 
 Use `UserConfiguration` for external authentication and user identification:
 
