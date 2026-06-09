@@ -108,6 +108,7 @@ Use `UserConfiguration` for external authentication and user identification:
 ```swift
 let userConfig = UserConfiguration(
     userId: "user123",
+    autoLogin: true,
     token: "auth-token-xyz",
     firstName: "John",
     lastName: "Doe",
@@ -118,6 +119,7 @@ let userConfig = UserConfiguration(
 **Properties:**
 
 - `userId: String` (required) - Unique string identifying the user
+- `autoLogin: Bool` (required) - Whether the user should be automatically logged in via external login
 - `token: String?` - Token for optional verification with your backend
 - `firstName: String?` - User's first name
 - `lastName: String?` - User's last name
