@@ -57,6 +57,7 @@
   {"name": "accent50", "hex": "#EDF0E6", "opacity": 1},
   {"name": "accent100", "hex": "#D6DDE7", "opacity": 1},
   {"name": "accent300", "hex": "#B0E04F", "opacity": 1},
+  {"name": "accent400", "hex": "#A2CE53", "opacity": 1},
   {"name": "accent500", "hex": "#85B92E", "opacity": 1},
   {"name": "accent600", "hex": "#759F33", "opacity": 1},
   {"name": "accent700", "hex": "#689426", "opacity": 1},
