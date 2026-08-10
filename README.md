@@ -189,7 +189,7 @@ class ViewController: UIViewController {
 }
 ```
 
-## Opening a specific event
+### Opening a specific event
 
 Pass an event id to open the SDK directly into that event, skipping the event list:
 
@@ -199,6 +199,7 @@ GMView(eventId: "event-id-xyz")
 
 // UIKit
 let getMomentsVC = GMViewController(eventId: "event-id-xyz")
+```
 
 Omit the parameter or pass nil to open the SDK on the event list as usual.
 
