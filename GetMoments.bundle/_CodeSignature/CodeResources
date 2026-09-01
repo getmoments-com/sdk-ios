@@ -6,7 +6,7 @@
 	<dict>
 		<key>Assets.car</key>
 		<data>
-		R3ToycHnycR5mIRCtAdOBxQZP/U=
+		Df+Vx4GNifkZJ1xIRrcbNnR160A=
 		</data>
 		<key>Exo2Semibold.ttf</key>
 		<data>
@@ -32,7 +32,7 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			mxMcjm+BRKyWma4ROHwOxarJiKc=
+			lS8399agiJkcIMz2fyTqtkHoLG8=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -41,16 +41,7 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			xhXZTFo8U3ZDaNykfaB/gef6SkE=
-			</data>
-			<key>optional</key>
-			<true/>
-		</dict>
-		<key>fi.lproj/Localizable.strings</key>
-		<dict>
-			<key>hash</key>
-			<data>
-			A/imcmvepMwIzA74/v5SP3X+WL0=
+			e4cqMzMdZsezr5O3Uz/xyGPMxAY=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -59,24 +50,6 @@
 		<data>
 		SmaICWCx+GpxXa6C1K5wLBK1qW8=
 		</data>
-		<key>hu.lproj/Localizable.strings</key>
-		<dict>
-			<key>hash</key>
-			<data>
-			v/HNJ5JND2I/Qp3SUNY2C7OPAsc=
-			</data>
-			<key>optional</key>
-			<true/>
-		</dict>
-		<key>sk.lproj/Localizable.strings</key>
-		<dict>
-			<key>hash</key>
-			<data>
-			BZ4uI8I3w+38zq6p/DAJCc1uFWk=
-			</data>
-			<key>optional</key>
-			<true/>
-		</dict>
 		<key>upload_arrow.lottie</key>
 		<data>
 		OEjSS2Maicn+FvXVLJVXRHwXLWI=
@@ -88,7 +61,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			666VQIHMtk7zBgalZ5ZeyLwR/RItVmj5T0aUZmYRR3s=
+			eXQxKyUf9ZYDvaZFKKETgoOqAPV/EyR7zquZJeEqDOA=
 			</data>
 		</dict>
 		<key>Exo2Semibold.ttf</key>
@@ -130,7 +103,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			2bXSFZ8tZKwadIJXa+yqDww/Im/cmgTUIq5ae0xDGiE=
+			SEOXucU26Bw1/IGCDGPhLzKCXFBcSZMU7Hv9QOjy6B0=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -139,16 +112,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			0CiUROTaDVOfoAWzoqOn5ZpmHW06ovsThG4PXj8Hj9w=
-			</data>
-			<key>optional</key>
-			<true/>
-		</dict>
-		<key>fi.lproj/Localizable.strings</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			Pf7OhN3s87YFBDys2EeAhyK1qI0TOiHdXvMAoVncY8I=
+			mtvM2BNc4VDWMUdIPkzcwYS5mDnQaiFVxuF+heTm6cM=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -159,24 +123,6 @@
 			<data>
 			OchCh4X8ASiowGoKPw8feja/BEg+NR27mPy3PtaQ3CM=
 			</data>
-		</dict>
-		<key>hu.lproj/Localizable.strings</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			3b0P4rkgEe4teoYFQcH0Qn4WVS5pbbbQ9ISjnaLWte8=
-			</data>
-			<key>optional</key>
-			<true/>
-		</dict>
-		<key>sk.lproj/Localizable.strings</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			TQ3B/ZpwZ4+rDBhZ2ZnwPswsT9zs/EQXklYSGvsobSI=
-			</data>
-			<key>optional</key>
-			<true/>
 		</dict>
 		<key>upload_arrow.lottie</key>
 		<dict>
