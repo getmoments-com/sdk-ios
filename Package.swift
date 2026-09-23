@@ -37,18 +37,18 @@ let package = Package(
         ),
         .binaryTarget(
             name: "GetMoments",
-            url: "https://git.ximilar.com/getmoments-public/mobile/getmoments-sdk-ios/-/releases/4.0.12/downloads/GetMoments.xcframework.zip",
-            checksum: "dc95bd883d1a9f376270c0cbcc1f6ea17464e9fece092a26cf8b356e3efb1cf8"
+            url: "https://git.ximilar.com/getmoments-public/mobile/getmoments-sdk-ios/-/releases/4.0.14/downloads/GetMoments.xcframework.zip",
+            checksum: "ca20791f21cf055170f3c38e0c5f508be41ac32232f16e3bc27c987dbaec92de"
         ),
         .binaryTarget(
             name: "Nuke",
-            url: "https://git.ximilar.com/getmoments-public/mobile/getmoments-sdk-ios/-/releases/4.0.12/downloads/Nuke.xcframework.zip",
-            checksum: "c3bffa96d5922086b11b56fd4fd0ae22adf19a72bf587b41c80ad8231e95acb7"
+            url: "https://git.ximilar.com/getmoments-public/mobile/getmoments-sdk-ios/-/releases/4.0.14/downloads/Nuke.xcframework.zip",
+            checksum: "298c600590bc463c4497230f184cca8b7ed7652c1772cbc33166473c10bb7312"
         ),
         .binaryTarget(
             name: "Lottie",
-            url: "https://git.ximilar.com/getmoments-public/mobile/getmoments-sdk-ios/-/releases/4.0.12/downloads/Lottie.xcframework.zip",
-            checksum: "ac65c0b1adfc6f5a3d808c049c3c001fd713e665b773493804a5531264eeb487"
+            url: "https://git.ximilar.com/getmoments-public/mobile/getmoments-sdk-ios/-/releases/4.0.14/downloads/Lottie.xcframework.zip",
+            checksum: "b59c55be440fb42ae38e5c3bd8986cf7569ff45fe1417a4e52d67b1d330bd683"
         ),
     ]
 )
