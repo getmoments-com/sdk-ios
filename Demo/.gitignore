@@ -1,0 +1,5 @@
+Demo.xcworkspace/
+Pods/
+build/
+Podfile.lock
+xcuserdata/

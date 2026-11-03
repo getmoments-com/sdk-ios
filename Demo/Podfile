@@ -1,0 +1,20 @@
+platform :ios, '16.0'
+
+source 'https://git.ximilar.com/getmoments-public/mobile/getmoments-sdk-ios.git'
+source 'https://cdn.cocoapods.org/'
+
+target 'Demo' do
+  # The GetMoments podspec is a static framework; dynamic linkage hides Shared.xcframework.
+  use_frameworks! :linkage => :static
+
+  pod 'GetMoments'
+
+  post_install do |installer|
+    installer.pods_project.targets.each do |target|
+      target.build_configurations.each do |config|
+        # GoogleSignIn's transitive pods still declare iOS 9/10, which Xcode refuses to build.
+        config.build_settings['IPHONEOS_DEPLOYMENT_TARGET'] = '16.0'
+      end
+    end
+  end
+end

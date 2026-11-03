@@ -26,6 +26,10 @@ source 'git@git.ximilar.com:getmoments-public/mobile/getmoments-sdk-ios.git'
 pod 'GetMoments'
 ```
 
+## Demo app
+
+`Demo/` is a minimal SwiftUI app integrating the SDK through CocoaPods. Run `pod install` in `Demo/` and open `Demo.xcworkspace`.
+
 ## Integration steps
 
 ### Step-by-step
