@@ -38,17 +38,17 @@ let package = Package(
         .binaryTarget(
             name: "GetMoments",
             url: "https://git.ximilar.com/getmoments-public/mobile/getmoments-sdk-ios/-/releases/4.2.0/downloads/GetMoments.xcframework.zip",
-            checksum: "d8fb845bc85508825b75af410fd9124686e02df1f544ef0cd54a915e2d5cb75c"
+            checksum: "f7220b69b6ddfa6a2afbc2c01b7416a348a96210acbbcfe5bb75e62da9e24964"
         ),
         .binaryTarget(
             name: "Nuke",
             url: "https://git.ximilar.com/getmoments-public/mobile/getmoments-sdk-ios/-/releases/4.2.0/downloads/Nuke.xcframework.zip",
-            checksum: "1f65ea71dd288cf79152f21ae17b3c7614caaf0d4ea16e9af9c739270c8583b4"
+            checksum: "3ad46117ffb4ae14e1bc0ccf31ed3824477bde7c8fe01651eb55977d6b9938ca"
         ),
         .binaryTarget(
             name: "Lottie",
             url: "https://git.ximilar.com/getmoments-public/mobile/getmoments-sdk-ios/-/releases/4.2.0/downloads/Lottie.xcframework.zip",
-            checksum: "be3ca661f5f01b57dedfc9638eeb807990e81f98dfe33a8dc4540baf8a6bb6c8"
+            checksum: "26463714170f557db47272c2a36ef81aa6c189af6af2adfef8353aa5ab9f5ffd"
         ),
     ]
 )
