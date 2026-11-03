@@ -22,6 +22,7 @@
   {"name": "selectedTabTintLight", "hex": "#8E68E6", "opacity": 1},
 
   {"name": "neutral50", "hex": "#FFFFFF", "opacity": 1},
+  {"name": "neutral150", "hex": "#F7F7F7", "opacity": 1},
   {"name": "neutral200", "hex": "#E8E8E8", "opacity": 1},
   {"name": "neutral300", "hex": "#D1D1D1", "opacity": 1},
   {"name": "neutral400", "hex": "#BFC4C4", "opacity": 1},
