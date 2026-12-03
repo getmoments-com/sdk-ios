@@ -40,6 +40,7 @@ pod 'GetMoments'
   - NSCameraUsageDescription - access to camera for recording videos
   - NSMicrophoneUsageDescription - access to microphone for recording videos with audio
 - Add key 'CFBundleAllowMixedLocalizations' and set value to YES. This enables the static framework to retrieve localized strings from it's bundle.
+- Optional: add `$(PRODUCT_BUNDLE_IDENTIFIER).getmoments.upload.*` to 'BGTaskSchedulerPermittedIdentifiers' so uploads keep running with their progress in the system UI after the user leaves the app (iOS 26+). Without it, uploads still continue through the background URL session.
 - Add 'Sign in with Apple' into app capabilities.
 - Add URL Types in project configuration:
   - com.googleusercontent.apps.130734831164-48pa119m42s7c9mf2udf3gs7g29fsdfo
@@ -63,6 +64,12 @@ As specified in the step-by-step guide above, these fields need to be in your pr
 
 <key>CFBundleAllowMixedLocalizations</key>
 <true/>
+
+<!-- Optional, iOS 26+: keeps uploads running with their progress in the system UI -->
+<key>BGTaskSchedulerPermittedIdentifiers</key>
+<array>
+    <string>$(PRODUCT_BUNDLE_IDENTIFIER).getmoments.upload.*</string>
+</array>
 ```
 
 ### URL Scheme
