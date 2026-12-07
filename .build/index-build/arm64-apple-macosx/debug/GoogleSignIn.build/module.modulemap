@@ -1,4 +1,0 @@
-module GoogleSignIn {
-    umbrella header "/Users/dominikagajdova/Desktop/desktop/Projects/getmoments-sdk-ios/.build/index-build/checkouts/GoogleSignIn-iOS/GoogleSignIn/Sources/Public/GoogleSignIn/GoogleSignIn.h"
-    export *
-}

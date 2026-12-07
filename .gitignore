@@ -1,9 +1,12 @@
-# Build artifacts — distributed via GitLab release attachments, not git.
+# Build artifacts — distributed via GitHub release assets, not git.
 GetMoments.xcframework/
 Nuke.xcframework/
 Lottie.xcframework/
 *.xcframework.zip
 GetMoments-*.zip
+
+# SwiftPM
+.build/
 
 # macOS
 .DS_Store

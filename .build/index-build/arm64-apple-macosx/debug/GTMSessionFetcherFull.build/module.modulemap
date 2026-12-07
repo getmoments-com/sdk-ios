@@ -1,4 +1,0 @@
-module GTMSessionFetcherFull {
-    umbrella "/Users/dominikagajdova/Desktop/desktop/Projects/getmoments-sdk-ios/.build/index-build/checkouts/gtm-session-fetcher/Sources/Full/Public"
-    export *
-}

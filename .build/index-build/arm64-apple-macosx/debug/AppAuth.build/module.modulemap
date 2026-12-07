@@ -1,4 +1,0 @@
-module AppAuth {
-    umbrella "/Users/dominikagajdova/Desktop/desktop/Projects/getmoments-sdk-ios/.build/index-build/checkouts/AppAuth-iOS/Sources/AppAuth"
-    export *
-}
