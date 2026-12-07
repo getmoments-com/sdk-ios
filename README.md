@@ -20,7 +20,7 @@ Add 'GetMoments' dependency into your Podfile:
 ```ruby
 source 'https://cdn.cocoapods.org/'
 # Add getmoments repository as pod source
-source 'git@git.ximilar.com:getmoments-public/mobile/getmoments-sdk-ios.git'
+source 'https://github.com/getmoments-com/sdk-ios.git'
 
 # add GetMoments pod
 pod 'GetMoments'
