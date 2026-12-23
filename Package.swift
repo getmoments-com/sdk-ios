@@ -37,18 +37,18 @@ let package = Package(
         ),
         .binaryTarget(
             name: "GetMoments",
-            url: "https://github.com/getmoments-com/sdk-ios/releases/download/4.2.5/GetMoments.xcframework.zip",
-            checksum: "3b353638b9b3c55d09a687d4e21b7014269fd82ff334b2f937e54309bf6ec46b"
+            url: "https://github.com/getmoments-com/sdk-ios/releases/download/4.2.6/GetMoments.xcframework.zip",
+            checksum: "5f79dedc96a0620a3e80674070d43eba0767149d25d0b3741c25bccaaf7bc762"
         ),
         .binaryTarget(
             name: "Nuke",
-            url: "https://github.com/getmoments-com/sdk-ios/releases/download/4.2.5/Nuke.xcframework.zip",
-            checksum: "a74237605955370e69c0f9e1d592c24ec60783124703b4acdb67f45c86271775"
+            url: "https://github.com/getmoments-com/sdk-ios/releases/download/4.2.6/Nuke.xcframework.zip",
+            checksum: "17d459228ea61a23ae367bcffcf71ca78887baa4c372704c52338e599c807a0c"
         ),
         .binaryTarget(
             name: "Lottie",
-            url: "https://github.com/getmoments-com/sdk-ios/releases/download/4.2.5/Lottie.xcframework.zip",
-            checksum: "595e9e49bf7e5aa682035db01f2370d07468ab4078fe16a7d666d57f3bbc1057"
+            url: "https://github.com/getmoments-com/sdk-ios/releases/download/4.2.6/Lottie.xcframework.zip",
+            checksum: "035c0f6943b9dcc74efd8fb741d80dc699e451c6f8e23bb40c505e17593d8df8"
         ),
     ]
 )
