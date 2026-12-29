@@ -112,7 +112,7 @@ func application(
 
 ### User configuration & SSO
 
-Supply a user configuration object to GMSDK initLibrary method to identify user. Use the auto login property to use sso login and automatically authenticate the user (skipping login/registration screens).
+Supply a user configuration object to GMSDK initLibrary method to identify user. It is required. Use the auto login property to use sso login and automatically authenticate the user (skipping login/registration screens).
 
 Use `UserConfiguration` for external authentication and user identification:
 
@@ -129,12 +129,16 @@ let userConfig = UserConfiguration(
 
 **Properties:**
 
-- `userId: String` (required) - Unique string identifying the user
+- `userId: String` (required) - Unique string identifying the user. The Get Moments backend later uses it to send push notifications (see below)
 - `autoLogin: Bool` (required) - Whether the user should be automatically logged in via external login
 - `token: String?` - Token for optional verification with your backend
 - `firstName: String?` - User's first name
 - `lastName: String?` - User's last name
 - `email: String?` - User's contact email
+
+### Push notifications
+
+The SDK doesn't deliver push notifications itself and doesn't ask for notification permission. When a user's video recap is ready, the Get Moments backend calls your (or your app builder's) notification API with the `userId` passed above, and your app's own push setup delivers it to that user's device. Pass the same ID that API uses to find the user, and keep it stable: a different ID means the notification goes nowhere.
 
 ### SwiftUI example
 
@@ -148,7 +152,10 @@ import GetMoments
 struct MyApp: App {
     init() {
         // Initialize the SDK
-        GMSDK.initLibrary(appId: "your-app-id")
+        GMSDK.initLibrary(
+            appId: "your-app-id",
+            userConfiguration: UserConfiguration(userId: "user123", autoLogin: true)
+        )
     }
 
     var body: some Scene {
@@ -186,7 +193,10 @@ class AppDelegate: UIResponder, UIApplicationDelegate {
         didFinishLaunchingWithOptions launchOptions: [UIApplication.LaunchOptionsKey: Any]?
     ) -> Bool {
         // Initialize the SDK
-        GMSDK.initLibrary(appId: "your-app-id")
+        GMSDK.initLibrary(
+            appId: "your-app-id",
+            userConfiguration: UserConfiguration(userId: "user123", autoLogin: true)
+        )
         return true
     }
 }
