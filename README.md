@@ -129,12 +129,16 @@ let userConfig = UserConfiguration(
 
 **Properties:**
 
-- `userId: String` (required) - Unique string identifying the user
+- `userId: String` (required) - Unique string identifying the user. The Get Moments backend later uses it to send push notifications (see below)
 - `autoLogin: Bool` (required) - Whether the user should be automatically logged in via external login
 - `token: String?` - Token for optional verification with your backend
 - `firstName: String?` - User's first name
 - `lastName: String?` - User's last name
 - `email: String?` - User's contact email
+
+### Push notifications
+
+The SDK doesn't deliver push notifications itself and doesn't ask for notification permission. When a user's video recap is ready, the Get Moments backend calls your (or your app builder's) notification API with the `userId` passed above, and your app's own push setup delivers it to that user's device. Pass the same ID that API uses to find the user, and keep it stable: a different ID means the notification goes nowhere.
 
 ### SwiftUI example
 
